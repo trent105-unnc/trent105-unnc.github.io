@@ -2,9 +2,9 @@ name: Sync publications
 
 # Pulls every member's UNNC-affiliated publications from OpenAlex (keyed by the
 # ORCID in each member file) and commits new or updated files to main.
-# Runs every Sunday 00:00 UTC; the two deploy workflows run on Monday 00:00 UTC
-# and never sync. A push made with GITHUB_TOKEN does not trigger other
-# workflows, so this never starts a deploy by itself.
+# Runs every Sunday 00:00 UTC. When it pushes new files it also dispatches
+# "publications-updated", which starts the "Deploy" workflow (a push made with
+# GITHUB_TOKEN does not trigger workflows by itself, so this is explicit).
 on:
   schedule:
     - cron: "0 0 * * 0" # Sundays 00:00 UTC
@@ -29,13 +29,14 @@ jobs:
         id: sync
         uses: markuxt/sync-publications@main
         with:
-          ror_id: 'https://ror.org/03y4dt428'
-          contact_email: 'DigitalPort.Lab@nottingham.edu.cn'
+          ror_id: "https://ror.org/03y4dt428"
+          contact_email: "DigitalPort.Lab@nottingham.edu.cn"
           # Optional. OpenAlex's free budget is shared per network IP (GitHub
           # runners included) and is often used up; a free key has its own.
           openalex_api_key: ${{ secrets.OPENALEX_API_KEY }}
 
       - name: Commit synced publications
+        id: commit
         env:
           NEW: ${{ steps.sync.outputs.new_publications_count }}
           SHOTS: ${{ steps.sync.outputs.screenshots_backfilled_count }}
@@ -44,9 +45,17 @@ jobs:
           git add src/publications
           if git diff --staged --quiet; then
             echo "Nothing to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: sync publications from OpenAlex"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Start the deploy workflow
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/dispatches" -f event_type=publications-updated

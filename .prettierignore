@@ -1,0 +1,9 @@
+# Generated / build output
+.nuxt
+.output
+.data
+dist
+# pnpm owns its lockfile's formatting
+pnpm-lock.yaml
+# Content Markdown is authored by hand — keep its formatting verbatim
+src/**/*.md

@@ -6,9 +6,6 @@ year: 2024
 image: assets/AGVoptimization.png
 funded: true
 ---
-
-**Simulation Case of Digital Twin AGV Scheduling Optimization in First Hospital**
-
 ![AGV Application in Hospital](assets/1707024117588.jpeg)
 *AGV Application in Hospital*
 

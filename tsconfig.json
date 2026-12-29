@@ -8,8 +8,6 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "preserve",
-    "types": [
-      "node"
-    ]
+    "types": ["node"]
   }
 }

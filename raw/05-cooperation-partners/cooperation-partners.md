@@ -14,18 +14,18 @@
 
 ## 诺丁汉大学 ASAP / COL 实验室
 
-诺丁汉大学 ASAP（后改为 COL）是国际知名的智能计算与调度优化实验室，曾是国际 SCI 期刊 *Journal of Scheduling* 多年的主编单位，也是两个国际非常有影响力的学术会议（PATAT 和 MISTA）的发起单位，先后与英国希思罗机场、曼彻斯特机场、荷兰航空（KLM）等大型企业建立了作业调度与核心资源配置优化的科研合作。团队多年从事运筹优化与智能决策方面的理论研究、关键算法创新以及实践应用。
+诺丁汉大学 ASAP（后改为 COL）是国际知名的智能计算与调度优化实验室，曾是国际 SCI 期刊 _Journal of Scheduling_ 多年的主编单位，也是两个国际非常有影响力的学术会议（PATAT 和 MISTA）的发起单位，先后与英国希思罗机场、曼彻斯特机场、荷兰航空（KLM）等大型企业建立了作业调度与核心资源配置优化的科研合作。团队多年从事运筹优化与智能决策方面的理论研究、关键算法创新以及实践应用。
 
 > ASAP (later renamed as COL) of the University of Nottingham UK is an internationally renowned intelligent computing and scheduling optimization lab. It was the editor-in-chief of the international SCI Journal of Scheduling for many years, and the initiator of two very influential international academic conferences (PATAT and MISTA). The unit has successively established scientific research cooperation with large enterprises such as Heathrow Airport, Manchester Airport, KLM on job scheduling and core resource allocation optimization. The team has been engaged in theoretical research, key algorithm innovation and practical application in operational research optimization and intelligent decision-making for many years.
 
 ![COL 实验室人员合影](assets/colheying.png)
-*COL 实验室人员合影*
+_COL 实验室人员合影_
 
 ![COL 与其他大学联合开设的课程](assets/COLProject.png)
-*COL 与其他大学联合开设的课程*
+_COL 与其他大学联合开设的课程_
 
 ![出版书目](assets/book.png)
-*出版书目*
+_出版书目_
 
 ---
 

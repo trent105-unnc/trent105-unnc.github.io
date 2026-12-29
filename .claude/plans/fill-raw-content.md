@@ -79,17 +79,17 @@
 
 把以下 raw 章节转为 News 文章（带日期），这些是 markuxt 中唯一适合长篇介绍性内容的栏目。
 
-| News 文件名 | 来源 | 标题 | 日期 |
-|---|---|---|---|
-| `2025-01-lab-introduction.md` | 01-introduction | 数字港口技术实验室简介 | 2025-01-15 |
-| `2025-02-team-overview.md` | 02-team/overview | 团队介绍与组织结构 | 2025-02-01 |
-| `2025-03-achievements.md` | 03-achievements/patents+publications | 成果概览：专利、软著与奖项 | 2025-03-01 |
-| `2025-04-unnc.md` | 04-unnc | 宁波诺丁汉大学介绍 | 2025-04-01 |
-| `2025-05-cooperation-partners.md` | 05-cooperation-partners | 联合单位与合作机构 | 2025-05-01 |
-| `2025-06-research-space.md` | 06-research-space | 科研场地 | 2025-06-01 |
-| `2025-07-research-equipment.md` | 07-research-equipment | 科研仪器与设备 | 2025-07-01 |
-| `2025-08-international-cooperation.md` | 08-international-cooperation（合并5个子文件） | 国际交流与合作 | 2025-08-01 |
-| `2025-09-core-technologies.md` | 09-core-technologies | 核心技术与研究方向 | 2025-09-01 |
+| News 文件名                            | 来源                                          | 标题                       | 日期       |
+| -------------------------------------- | --------------------------------------------- | -------------------------- | ---------- |
+| `2025-01-lab-introduction.md`          | 01-introduction                               | 数字港口技术实验室简介     | 2025-01-15 |
+| `2025-02-team-overview.md`             | 02-team/overview                              | 团队介绍与组织结构         | 2025-02-01 |
+| `2025-03-achievements.md`              | 03-achievements/patents+publications          | 成果概览：专利、软著与奖项 | 2025-03-01 |
+| `2025-04-unnc.md`                      | 04-unnc                                       | 宁波诺丁汉大学介绍         | 2025-04-01 |
+| `2025-05-cooperation-partners.md`      | 05-cooperation-partners                       | 联合单位与合作机构         | 2025-05-01 |
+| `2025-06-research-space.md`            | 06-research-space                             | 科研场地                   | 2025-06-01 |
+| `2025-07-research-equipment.md`        | 07-research-equipment                         | 科研仪器与设备             | 2025-07-01 |
+| `2025-08-international-cooperation.md` | 08-international-cooperation（合并5个子文件） | 国际交流与合作             | 2025-08-01 |
+| `2025-09-core-technologies.md`         | 09-core-technologies                          | 核心技术与研究方向         | 2025-09-01 |
 
 - frontmatter：title, date, tags, description, image
 - 每个 news 文件复制对应的 assets 图片

@@ -102,7 +102,7 @@ Open positions for recruitment.
 Both patterns are available for **all content types** (members, news, publications, projects, positions):
 
 | Pattern             | When to use                                 | Example                                    |
-|---------------------|---------------------------------------------|--------------------------------------------|
+| ------------------- | ------------------------------------------- | ------------------------------------------ |
 | Single `.md` file   | Simple content, no dedicated assets         | `news/my-article.md`                       |
 | Folder + `index.md` | Content with its own images/videos/diagrams | `projects/my-project/index.md` + `assets/` |
 
@@ -143,7 +143,7 @@ To add or update a UI string, edit both files. Keep the dot-namespaced keys iden
 Localize a Markdown file by adding a locale suffix:
 
 | Filename        | Locale             |
-|-----------------|--------------------|
+| --------------- | ------------------ |
 | `page.md`       | English (default)  |
 | `page.zh-CN.md` | Simplified Chinese |
 

@@ -11,8 +11,8 @@
 **实验室主任** · 计算机科学系教授
 
 - 浙江省自然科学基金杰青；浙江省"钱江人才"计划；浙江省高等学校中青年学科带头人；英国诺丁汉大学博士（PhD, University of Nottingham, UK）
-- SCI 期刊 *EJOR*、*TEVC*、*Networks* 编委
-- 高质量学术论文 110 余篇，包括 *TRB*、*INFORMS JOC* 等 A 类期刊；主持国家自然基金及省市项目 20 余项，科研经费 1400 余万元；培养博士生 10 余名
+- SCI 期刊 _EJOR_、_TEVC_、_Networks_ 编委
+- 高质量学术论文 110 余篇，包括 _TRB_、_INFORMS JOC_ 等 A 类期刊；主持国家自然基金及省市项目 20 余项，科研经费 1400 余万元；培养博士生 10 余名
 
 **研究方向**：计算机科学与运筹学（Computer Science and Operations Research）
 
@@ -27,7 +27,7 @@
 **实验室副主任** · 全球事务与合作副校长 · 信息系统与数字创新教授
 
 - 马来西亚十大杰出青年；宁波 3315 外籍专家；外国优秀青年学者研究基金项目获得者；宁波茶花奖获得者
-- *Industrial Management & Data Systems* 联合主编；Elsevier 中国顶级被引量学者；斯坦福-Elsevier 世界前 2% 被引量学者
+- _Industrial Management & Data Systems_ 联合主编；Elsevier 中国顶级被引量学者；斯坦福-Elsevier 世界前 2% 被引量学者
 - 英国诺丁汉大学博士；马来西亚多媒体大学博士；香港理工大学博士后；发表 SSCI/SCI 期刊论文 100 余篇
 
 **研究方向**：信息系统与运作管理；计算机科学与运筹学
@@ -253,4 +253,4 @@ IEEE、Springer、Frontier 和 PLOS 等出版社旗下多个期刊的副主编�
 
 **研究方向**：优化与机器学习（Optimisation and Machine Learning）
 
-国家自然科学优秀青年基金、联合基金重点项目评审专家；在 *TR Part C*、*CIE*、*IJPR* 等期刊发表论文 10 余篇。
+国家自然科学优秀青年基金、联合基金重点项目评审专家；在 _TR Part C_、_CIE_、_IJPR_ 等期刊发表论文 10 余篇。

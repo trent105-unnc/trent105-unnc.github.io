@@ -42,7 +42,7 @@ pnpm install
 pnpm dev
 ```
 
-Open http://localhost:3000. You should see the homepage with a **Demo Member** and a **Welcome** news post.
+Open `http://localhost:3000`. You should see the homepage with a **Demo Member** and a **Welcome** news post.
 
 > If you hit `connect EINVAL`, it's a known Nuxt issue ([nuxt/nuxt#35253](https://github.com/nuxt/nuxt/issues/35253)); the dev script already sets `TMPDIR=/tmp` as a workaround.
 
@@ -117,7 +117,7 @@ After choosing a preset, you can still override colors, fonts, spacing, and othe
 ```css
 :root {
   --color-primary: #0a2540;
-  --font-display: 'Fraunces', serif;
+  --font-display: "Fraunces", serif;
   /* ... */
 }
 ```

@@ -17,28 +17,28 @@
 主要设备包括：机械臂、H200 集群、AI 计算卡、虚拟现实设备、AGV 导引车、超算中心、智慧 4K 大屏、M200 无人机、工作站、目标检测系统等。
 
 ![机械臂](assets/botArm.jpg)
-*机械臂*
+_机械臂_
 
 ![AGV 导引车](assets/agv.png)
-*AGV 导引车*
+_AGV 导引车_
 
 ![M200 无人机](assets/Drone.png)
-*M200 无人机*
+_M200 无人机_
 
 ![RTX5000 ADA](assets/5000Ada.png)
-*RTX5000 ADA*
+_RTX5000 ADA_
 
 ![超算中心](assets/HPC.png)
-*超算中心*
+_超算中心_
 
 ![工作站](assets/workstations.jpg)
-*工作站*
+_工作站_
 
 ![虚拟现实设备](assets/港口实验室照片2.jpg)
-*虚拟现实设备*
+_虚拟现实设备_
 
 ![智慧 4K 大屏](assets/screen.png)
-*智慧 4K 大屏*
+_智慧 4K 大屏_
 
 ![目标检测系统](assets/ODC.png)
-*目标检测系统*
+_目标检测系统_

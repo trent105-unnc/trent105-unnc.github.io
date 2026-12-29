@@ -8,9 +8,9 @@
 
 合作内容："集装箱运输优化系统"、"港内集卡优化派发系统"。
 
-> *Ningbo-Zhoushan Port and its affiliated information logistics companies*
-> *"Container Transportation Optimization System"*
-> *"Port Internal Container Truck Optimization Dispatch System"*
+> _Ningbo-Zhoushan Port and its affiliated information logistics companies_
+> _"Container Transportation Optimization System"_
+> _"Port Internal Container Truck Optimization Dispatch System"_
 
 ## 中电科（宁波）海洋电子研究院等
 
@@ -18,9 +18,9 @@
 
 合作方：中电科（宁波）海洋电子研究院有限公司、宁波气象服务中心、宁波油港轮驳有限公司。合作内容：基于多感知融合的港作船舶航迹优化与智能调度系统。
 
-> *China Electronics Technology Group Corporation (Ningbo) Marine Electronics Research Institute Co., Ltd.*
-> *Ningbo Meteorological Service Center, Ningbo Oil Port Lighterage Co., Ltd.*
-> *Port Operation Ship Trajectory Optimization and Intelligent Scheduling System Based on Multi-Sensory Fusion*
+> _China Electronics Technology Group Corporation (Ningbo) Marine Electronics Research Institute Co., Ltd._
+> _Ningbo Meteorological Service Center, Ningbo Oil Port Lighterage Co., Ltd._
+> _Port Operation Ship Trajectory Optimization and Intelligent Scheduling System Based on Multi-Sensory Fusion_
 
 ## 宁波纬诚科技股份有限公司
 
@@ -28,8 +28,8 @@
 
 合作内容：安全生产数字孪生系统。
 
-> *Ningbo Weicheng Technology Co., Ltd.*
-> *Safety Production Digital Twin System*
+> _Ningbo Weicheng Technology Co., Ltd._
+> _Safety Production Digital Twin System_
 
 ## 宁波海上鲜信息技术股份有限公司
 
@@ -37,8 +37,8 @@
 
 合作内容：基于卫星通信的海产交易服务平台及渔业大数据中心建设。
 
-> *Ningbo Haishangxian Information Technology Co., Ltd.*
-> *Construction of a Marine Products Trading Service Platform and Fisheries Big Data Center Based on Satellite Communication*
+> _Ningbo Haishangxian Information Technology Co., Ltd._
+> _Construction of a Marine Products Trading Service Platform and Fisheries Big Data Center Based on Satellite Communication_
 
 ## 上海鸭嘴兽供应链管理有限公司
 
@@ -46,8 +46,8 @@
 
 合作内容：基于 AI 的智能录单、匹配、派单、运输监控流程优化。
 
-> *Shanghai Platypus Supply Chain Management Co., Ltd.*
-> *AI-based intelligent order recording, matching, dispatching, and transportation monitoring process optimization*
+> _Shanghai Platypus Supply Chain Management Co., Ltd._
+> _AI-based intelligent order recording, matching, dispatching, and transportation monitoring process optimization_
 
 ## 武汉斗鱼网络科技有限公司
 
@@ -55,8 +55,8 @@
 
 合作内容：文本分析、图像识别、视频分析技术。
 
-> *Wuhan Douyu Network Technology Co., Ltd.*
-> *Text analysis, image recognition, video analysis technology*
+> _Wuhan Douyu Network Technology Co., Ltd._
+> _Text analysis, image recognition, video analysis technology_
 
 ## 上海平安好医生、宁波市第一医院
 
@@ -64,8 +64,8 @@
 
 合作内容：基于大数据的在线医疗系统。
 
-> *Shanghai Ping An Good Doctor, Ningbo First Hospital*
-> *Online Medical System Based on Big Data (Online AI Medical Consultation)*
+> _Shanghai Ping An Good Doctor, Ningbo First Hospital_
+> _Online Medical System Based on Big Data (Online AI Medical Consultation)_
 
 ## 华为宁波人工智能超算中心
 
@@ -73,5 +73,5 @@
 
 合作内容：人工智能研究、人才培养、产教融合与本土产业发展。
 
-> *Huawei Ningbo Artificial Intelligence Supercomputing Center*
-> *Artificial intelligence research, talent cultivation, integration of industry and education, and local industry development*
+> _Huawei Ningbo Artificial Intelligence Supercomputing Center_
+> _Artificial intelligence research, talent cultivation, integration of industry and education, and local industry development_

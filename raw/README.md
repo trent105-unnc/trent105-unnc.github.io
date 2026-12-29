@@ -7,10 +7,12 @@
 ### 一、[简介 Introduction](01-introduction/introduction.md)
 
 ### 二、团队介绍 Team
+
 - [组织结构与委员会](02-team/overview.md)
 - [实验室人员 Lab Members](02-team/members.md)（20 位学术带头人与核心成员）
 
 ### 三、成果介绍 Achievements
+
 - [专利、软著与奖项](03-achievements/patents-software-copyrights.md)
 - [论文发表 Publications](03-achievements/publications.md)
 
@@ -23,6 +25,7 @@
 ### 七、[科研仪器 Research Equipment](07-research-equipment/research-equipment.md)
 
 ### 八、实验室对外交流与合作 Laboratory International Communication and Cooperation
+
 - [学术会议 Academic Conferences](08-international-cooperation/academic-conferences.md)（举办 / 参与 / 展会）
 - [开放基金项目 Laboratory Open Fund](08-international-cooperation/open-fund.md)
 - [高校间合作 Inter-university Cooperation](08-international-cooperation/university-cooperation.md)
@@ -32,6 +35,7 @@
 ### 九、[核心技术 Core Technologies](09-core-technologies/core-technologies.md)
 
 ### 十、案例应用 Application Cases
+
 - [项目目录 Project Overview](10-application-cases/overview.md)
 - [宁波港港口作业调度优化](10-application-cases/case-ningbo-port-scheduling.md)
 - [宁波大榭招商国际码头智慧大屏仿真方案](10-application-cases/case-daxie-smart-screen.md)
@@ -43,6 +47,7 @@
 - [基于能量收集的人工智能边缘计算技术研究](10-application-cases/case-energy-harvesting.md)
 
 ### 十一、人才培养 Academic Programs
+
 - [博士招生 Doctoral Research Opportunities](11-academic-programs/doctoral.md)
 - [硕士招生 Graduate Studies](11-academic-programs/masters.md)
 - [联系方式 Contact](11-academic-programs/contact.md)

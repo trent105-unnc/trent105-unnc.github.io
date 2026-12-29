@@ -29,7 +29,7 @@
 > Professor Ruibin Bai from the School of Computer Science serves as the director of the laboratory. The laboratory has appointed several experts and scholars as members of the academic committee, among which Professor Yaochu Jin from West Lake University serves as the director, and other members are Changjiang Scholars, Outstanding Young Scholars, and well-known overseas scholars.
 
 ![实验室结构](assets/labstruct.png)
-*实验室结构*
+_实验室结构_
 
 ### 研究梯队与成果一览（自 2023 年评为市重点实验室）
 
@@ -43,17 +43,17 @@
 
 ## 委员会 Committee
 
-| 姓名 | 职务 | 单位 | 简介 |
-| --- | --- | --- | --- |
-| 金耀初 | 主任 | 西湖大学 | 欧洲科学院院士、IEEE CIS President、IEEE Fellow |
-| 张孟杰 | 副主任 | 新西兰 Victoria University of Wellington | 新西兰科学院院士、IEEE Fellow |
-| 王凌 | 副主任 | 清华大学 | 中国仿真学会常务副理事长 |
-| 张青富 | 委员 | 香港城市大学 | IEEE Fellow |
-| 杨根科 | 委员 | 上海交通大学 | 上海交通大学研究生院副院长 |
-| 张国川 | 委员 | 浙江大学 | 中国运筹学会副理事长、亚洲算法与计算协会（AAAC）创始成员 |
-| 车阿大 | 委员 | 西北工业大学 | IEEE T-ITS 副主编 |
-| 镇璐 | 委员 | 上海大学 | 国务院政府特殊津贴专家、ORS Fellow |
-| 周军 | 委员 | 西北工业大学宁波研究生院 | 中国自动化学会空间及运动体控制专业委员会副主任委员 |
-| 李坚强 | 委员 | 深圳大学 | 大数据系统计算技术国家工程实验室执行主任、杰青 |
+| 姓名   | 职务   | 单位                                     | 简介                                                     |
+| ------ | ------ | ---------------------------------------- | -------------------------------------------------------- |
+| 金耀初 | 主任   | 西湖大学                                 | 欧洲科学院院士、IEEE CIS President、IEEE Fellow          |
+| 张孟杰 | 副主任 | 新西兰 Victoria University of Wellington | 新西兰科学院院士、IEEE Fellow                            |
+| 王凌   | 副主任 | 清华大学                                 | 中国仿真学会常务副理事长                                 |
+| 张青富 | 委员   | 香港城市大学                             | IEEE Fellow                                              |
+| 杨根科 | 委员   | 上海交通大学                             | 上海交通大学研究生院副院长                               |
+| 张国川 | 委员   | 浙江大学                                 | 中国运筹学会副理事长、亚洲算法与计算协会（AAAC）创始成员 |
+| 车阿大 | 委员   | 西北工业大学                             | IEEE T-ITS 副主编                                        |
+| 镇璐   | 委员   | 上海大学                                 | 国务院政府特殊津贴专家、ORS Fellow                       |
+| 周军   | 委员   | 西北工业大学宁波研究生院                 | 中国自动化学会空间及运动体控制专业委员会副主任委员       |
+| 李坚强 | 委员   | 深圳大学                                 | 大数据系统计算技术国家工程实验室执行主任、杰青           |
 
 > 详细的实验室人员介绍见 [实验室人员 Lab Members](members.md)。
