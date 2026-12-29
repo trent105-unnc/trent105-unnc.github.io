@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Unlocking the Potential of Cable-Driven Continuum Robots: A Comprehensive
-Review and Future Directions"
+title: "Unlocking the Potential of Cable-Driven Continuum Robots: A Comprehensive Review and Future Directions"
 authors:
   - Bai, Haotian
   - Lee, Boon Giin
@@ -32,7 +31,7 @@ year: 2024
 doi: https://doi.org/10.3390/act13020052
 openalex_id: W4391384603
 venue: Actuators
-abstract_screenshot: 
+abstract_screenshot: unlocking-the-potential-of-cable-driven-continuum-robots-a-comprehensive-review.png
 keywords:
   - Robot
   - Engineering
@@ -41,6 +40,7 @@ keywords:
   - Systems engineering
   - Artificial intelligence
   - Psychology
+
 ---
 
 Rigid robots have found wide-ranging applications in manufacturing automation, owing to their high loading capacity, high speed, and high precision. Nevertheless, these robots typically feature joint-based drive mechanisms, possessing limited degrees of freedom (DOF), bulky structures, and low manipulability in confined spaces. In contrast, continuum robots, drawing inspiration from biological structures, exhibit characteristics such as high compliance, lightweight designs, and high adaptability to various environments. Among them, cable-driven continuum robots (CDCRs) driven by multiple cables offer advantages like higher dynamic response compared to pneumatic systems and increased working space and higher loading capacity compared to shape memory alloy (SMA) drives. However, CDCRs also exhibit some shortcomings, including complex motion, drive redundancy, challenging modeling, and control difficulties. This study presents a comprehensive analysis and summary of CDCR research progress across four key dimensions: configuration design, kinematics and dynamics modeling, motion planning, and motion control. The objective of this study is to identify common challenges, propose solutions, and unlock the full potential of CDCRs for a broader range of applications.

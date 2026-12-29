@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Exploring young students’ learning experiences with the iPad: a comparative
-study in Hong Kong international primary schools"
+title: "Exploring young students’ learning experiences with the iPad: a comparative study in Hong Kong international primary schools"
 authors:
   - Wang, Tianchong
   - Towey, Dave

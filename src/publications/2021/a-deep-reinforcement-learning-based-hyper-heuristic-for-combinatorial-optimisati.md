@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A deep reinforcement learning based hyper-heuristic for combinatorial
-optimisation with uncertainties
+title: A deep reinforcement learning based hyper-heuristic for combinatorial optimisation with uncertainties
 authors:
   - Zhang, Yuchang
   - Bai, Ruibin

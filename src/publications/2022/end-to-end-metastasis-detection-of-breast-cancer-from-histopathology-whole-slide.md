@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: End-to-end metastasis detection of breast cancer from histopathology whole slide
-images
+title: End-to-end metastasis detection of breast cancer from histopathology whole slide images
 authors:
   - Khaliliboroujeni, Sepideh
   - He, Xiangjian

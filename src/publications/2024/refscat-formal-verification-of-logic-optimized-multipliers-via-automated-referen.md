@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "RefSCAT: Formal Verification of Logic-Optimized Multipliers via Automated
-Reference Multiplier Generation and SCA-SAT Synergy"
+title: "RefSCAT: Formal Verification of Logic-Optimized Multipliers via Automated Reference Multiplier Generation and SCA-SAT Synergy"
 authors:
   - Li, Rui
   - Li, Lin

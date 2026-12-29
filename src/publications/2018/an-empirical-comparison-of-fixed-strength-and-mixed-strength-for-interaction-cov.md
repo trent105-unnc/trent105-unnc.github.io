@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: An Empirical Comparison of Fixed-Strength and Mixed-Strength for Interaction
-Coverage Based Prioritization
+title: An Empirical Comparison of Fixed-Strength and Mixed-Strength for Interaction Coverage Based Prioritization
 authors:
   - Huang, Rubing
   - Zhang, Quanjun

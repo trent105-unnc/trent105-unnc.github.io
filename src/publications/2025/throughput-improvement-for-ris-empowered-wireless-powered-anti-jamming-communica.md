@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Throughput Improvement for RIS-Empowered Wireless Powered Anti-Jamming
-Communication Networks (WPAJCN)
+title: Throughput Improvement for RIS-Empowered Wireless Powered Anti-Jamming Communication Networks (WPAJCN)
 authors:
   - Chu, Zheng
   - Chieng, David

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Hydrogen Production by Fluidized Bed Reactors: A Quantitative Perspective Using
-the Supervised Machine Learning Approach"
+title: "Hydrogen Production by Fluidized Bed Reactors: A Quantitative Perspective Using the Supervised Machine Learning Approach"
 authors:
   - Lian, Zheng
   - Wang, Yixiao
@@ -32,7 +31,7 @@ year: 2021
 doi: https://doi.org/10.3390/j4030022
 openalex_id: W3180615795
 venue: J — Multidisciplinary Scientific Journal
-abstract_screenshot: 
+abstract_screenshot: hydrogen-production-by-fluidized-bed-reactors-a-quantitative-perspective-using-t.png
 keywords:
   - Fluidized bed
   - Hydrogen production
@@ -45,6 +44,7 @@ keywords:
   - Computer science
   - Engineering
   - Chemistry
+
 ---
 
 The current hydrogen generation technologies, especially biomass gasification using fluidized bed reactors (FBRs), were rigorously reviewed. There are involute operational parameters in a fluidized bed gasifier that determine the anticipated outcomes for hydrogen production purposes. However, limited reviews are present that link these parametric conditions with the corresponding performances based on experimental data collection. Using the constructed artificial neural networks (ANNs) as the supervised machine learning algorithm for data training, the operational parameters from 52 literature reports were utilized to perform both the qualitative and quantitative assessments of the performance, such as the hydrogen yield (HY), hydrogen content (HC) and carbon conversion efficiency (CCE). Seven types of operational parameters, including the steam-to-biomass ratio (SBR), equivalent ratio (ER), temperature, particle size of the feedstock, residence time, lower heating value (LHV) and carbon content (CC), were closely investigated. Six binary parameters have been identified to be statistically significant to the performance parameters (hydrogen yield (HY)), hydrogen content (HC) and carbon conversion efficiency (CCE) by analysis of variance (ANOVA). The optimal operational conditions derived from the machine leaning were recommended according to the needs of the outcomes. This review may provide helpful insights for researchers to comprehensively consider the operational conditions in order to achieve high hydrogen production using fluidized bed reactors during biomass gasification.

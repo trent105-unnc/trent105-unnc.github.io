@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The Influence of Fundamental Factors on Chinese Residential Real Estate Prices:
-A Unique Data Panel Study"
+title: "The Influence of Fundamental Factors on Chinese Residential Real Estate Prices: A Unique Data Panel Study"
 authors:
   - Hua, Xiuping
   - Sun, Laixiang

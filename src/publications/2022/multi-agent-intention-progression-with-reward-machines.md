@@ -16,8 +16,7 @@ authors_orcid:
 year: 2022
 doi: https://doi.org/10.24963/ijcai.2022/31
 openalex_id: W4285602641
-venue: Proceedings of the Thirty-First International Joint Conference on Artificial
-Intelligence
+venue: Proceedings of the Thirty-First International Joint Conference on Artificial Intelligence
 abstract_screenshot: multi-agent-intention-progression-with-reward-machines.png
 keywords:
   - Computer science

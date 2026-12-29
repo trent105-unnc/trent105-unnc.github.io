@@ -1,8 +1,6 @@
 ---
 _hidden: false
-title: "Sproutfit: an immersive seed-planting virtual reality game to enhance patient
-motivation for performing exercises for the prevention of venous thromboembolism
-through loss and avoidance gamification"
+title: "Sproutfit: an immersive seed-planting virtual reality game to enhance patient motivation for performing exercises for the prevention of venous thromboembolism through loss and avoidance gamification"
 authors:
   - Han, Renzhi
   - Lee, Boon Giin

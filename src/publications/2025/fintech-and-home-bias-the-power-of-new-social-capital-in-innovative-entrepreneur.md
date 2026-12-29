@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Fintech and home bias: The power of new social capital in innovative
-entrepreneurial financing"
+title: "Fintech and home bias: The power of new social capital in innovative entrepreneurial financing"
 authors:
   - Hu, Jianwei
   - Hua, Xiuping

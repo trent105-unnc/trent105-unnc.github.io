@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Virtual Peer Mentor to Enhance Social Presence in VR Rehabilitation for
-Recovering Heart-Attack Patients
+title: A Virtual Peer Mentor to Enhance Social Presence in VR Rehabilitation for Recovering Heart-Attack Patients
 authors:
   - Han, Renzhi
   - Lee, B. C.

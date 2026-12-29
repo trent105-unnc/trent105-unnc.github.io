@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Exploring determinants of housing prices: A case study of Chinese experience in
-1999–2010"
+title: "Exploring determinants of housing prices: A case study of Chinese experience in 1999–2010"
 authors:
   - Zhang, Yanbing
   - Hua, Xiuping

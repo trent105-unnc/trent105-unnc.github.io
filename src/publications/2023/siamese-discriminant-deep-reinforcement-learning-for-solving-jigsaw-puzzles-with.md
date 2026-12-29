@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Siamese-Discriminant Deep Reinforcement Learning for Solving Jigsaw Puzzles with
-Large Eroded Gaps
+title: Siamese-Discriminant Deep Reinforcement Learning for Solving Jigsaw Puzzles with Large Eroded Gaps
 authors:
   - Song, Xingke
   - Jin, Jiahuan

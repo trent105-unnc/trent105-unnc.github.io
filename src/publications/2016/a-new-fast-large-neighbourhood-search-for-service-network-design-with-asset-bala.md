@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A new fast large neighbourhood search for service network design with asset
-balance constraints
+title: A new fast large neighbourhood search for service network design with asset balance constraints
 authors:
   - Bai, Ruibin
   - Woodward, John R.

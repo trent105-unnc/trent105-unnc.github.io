@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Covering Array Constructors: An Experimental Analysis of Their Interaction
-Coverage and Fault Detection"
+title: "Covering Array Constructors: An Experimental Analysis of Their Interaction Coverage and Fault Detection"
 authors:
   - Huang, Rubing
   - Chen, Haibo

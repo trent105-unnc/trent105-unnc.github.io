@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Fuzzy-based Heuristic Algorithm for Online Outbound Container Stacking Problem
-with Uncertain Weight Information
+title: A Fuzzy-based Heuristic Algorithm for Online Outbound Container Stacking Problem with Uncertain Weight Information
 authors:
   - Li, Jiawei
   - Zhou, Can

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Effects of Augmented Reality Gamification on Students’ Intrinsic Motivation and
-Performance
+title: Effects of Augmented Reality Gamification on Students’ Intrinsic Motivation and Performance
 authors:
   - Gill, Amarpreet
   - Irwin, Derek

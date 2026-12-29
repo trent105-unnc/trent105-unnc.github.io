@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Multiple proximities and inter-agency collaboration within a policy network:
-The case of innovation policymaking in China"
+title: "Multiple proximities and inter-agency collaboration within a policy network: The case of innovation policymaking in China"
 authors:
   - Sun, Yutao
   - Jiang, Lin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Researching and supporting student note-taking: Building a multimedia
-note-taking app"
+title: "Researching and supporting student note-taking: Building a multimedia note-taking app"
 authors:
   - Towey, Dave
   - Foster, David A.

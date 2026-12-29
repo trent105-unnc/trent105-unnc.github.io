@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Safety-Driven AMR End-to-End Navigation Framework Based on Sparse Sensor Human
-Behavior Prediction
+title: Safety-Driven AMR End-to-End Navigation Framework Based on Sparse Sensor Human Behavior Prediction
 authors:
   - Jia, Fuhua
   - Yang, Kai

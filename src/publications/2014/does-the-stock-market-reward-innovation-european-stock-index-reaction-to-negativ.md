@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Does the stock market reward innovation? European stock index reaction to
-negative news during the global financial crisis
+title: Does the stock market reward innovation? European stock index reaction to negative news during the global financial crisis
 authors:
   - Adcock, Christopher J.
   - Hua, Xiuping

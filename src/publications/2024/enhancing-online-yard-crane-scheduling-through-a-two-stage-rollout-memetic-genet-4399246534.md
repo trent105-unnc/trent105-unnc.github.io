@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: Enhancing Online Yard Crane Scheduling through a Two-Stage Rollout Memetic
-Genetic Programming
+title: Enhancing Online Yard Crane Scheduling through a Two-Stage Rollout Memetic Genetic Programming
 authors:
   - Jin, Chenwei
   - Bai, Ruibin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Preventive Regulation and Spillover Effects: Evidence from Stock Price Crash
-Risk"
+title: "Preventive Regulation and Spillover Effects: Evidence from Stock Price Crash Risk"
 authors:
   - Huang, Henry He
   - Zhao, Gang

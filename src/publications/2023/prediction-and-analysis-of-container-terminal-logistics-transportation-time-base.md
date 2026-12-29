@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: "Prediction and Analysis of Container Terminal Logistics Transportation Time
-Based on Simulation Interactive Modeling: A Case Study of Ningbo Port"
+title: "Prediction and Analysis of Container Terminal Logistics Transportation Time Based on Simulation Interactive Modeling: A Case Study of Ningbo Port"
 authors:
   - Wang, Ruoqi
   - Li, Jiawei

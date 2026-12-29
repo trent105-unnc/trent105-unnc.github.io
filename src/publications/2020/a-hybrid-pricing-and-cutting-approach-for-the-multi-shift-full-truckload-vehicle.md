@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A hybrid pricing and cutting approach for the multi-shift full truckload vehicle
-routing problem
+title: A hybrid pricing and cutting approach for the multi-shift full truckload vehicle routing problem
 authors:
   - Xue, Ning
   - Bai, Ruibin

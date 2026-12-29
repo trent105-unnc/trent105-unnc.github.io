@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Protocol for Classification Single-Cell PBMC Types from Pathological Samples
-Using Supervised Machine Learning
+title: Protocol for Classification Single-Cell PBMC Types from Pathological Samples Using Supervised Machine Learning
 authors:
   - Lyu, Minjie
   - Xin, Lin

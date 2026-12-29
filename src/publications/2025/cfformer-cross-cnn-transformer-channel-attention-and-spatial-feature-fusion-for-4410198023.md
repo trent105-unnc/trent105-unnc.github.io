@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Cfformer: Cross Cnn-Transformer Channel Attention and Spatial Feature Fusion
-for Improved Segmentation of Low-Quality Medical Images"
+title: "Cfformer: Cross Cnn-Transformer Channel Attention and Spatial Feature Fusion for Improved Segmentation of Low-Quality Medical Images"
 authors:
   - Li, Jiaxuan
   - Xu, Qing

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Quality Optimization of Adaptive Applications via Deep Reinforcement Learning in
-Energy Harvesting Edge Devices
+title: Quality Optimization of Adaptive Applications via Deep Reinforcement Learning in Energy Harvesting Edge Devices
 authors:
   - Chen, Fupeng
   - Yu, Heng

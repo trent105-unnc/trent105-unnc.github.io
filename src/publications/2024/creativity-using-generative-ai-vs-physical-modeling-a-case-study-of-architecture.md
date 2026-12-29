@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Creativity Using Generative AI vs. Physical Modeling: A Case Study of
-Architecture Workshops in a SfHEI"
+title: "Creativity Using Generative AI vs. Physical Modeling: A Case Study of Architecture Workshops in a SfHEI"
 authors:
   - Wang, Yimeng
   - Irwin, Derek

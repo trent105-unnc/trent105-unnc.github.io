@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A strategic approach to improve sustainability in transportation service
-procurement
+title: A strategic approach to improve sustainability in transportation service procurement
 authors:
   - Basu, R. Jothi
   - Bai, Ruibin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Proximity‐Based Filtering: An Improved Adaptive Random Testing Approach Based
-on Orthogonal Bisections and Imaginary Offsets"
+title: "Proximity‐Based Filtering: An Improved Adaptive Random Testing Approach Based on Orthogonal Bisections and Imaginary Offsets"
 authors:
   - Ackah-Arthur, Hilary
   - Chen, Jinfu

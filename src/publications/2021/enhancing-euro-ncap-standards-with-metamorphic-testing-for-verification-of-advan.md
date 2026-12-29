@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Enhancing Euro NCAP Standards with Metamorphic Testing for Verification of
-Advanced Driver-Assistance Systems
+title: Enhancing Euro NCAP Standards with Metamorphic Testing for Verification of Advanced Driver-Assistance Systems
 authors:
   - Iqbal, Muhammad
   - Han, Jia Cheng

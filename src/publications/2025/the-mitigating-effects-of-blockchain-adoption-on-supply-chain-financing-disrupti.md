@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The mitigating effects of blockchain adoption on supply chain financing
-disruptions under crises: Evidence from China"
+title: "The mitigating effects of blockchain adoption on supply chain financing disruptions under crises: Evidence from China"
 authors:
   - Li, Haolin
   - Cheng, Sirui

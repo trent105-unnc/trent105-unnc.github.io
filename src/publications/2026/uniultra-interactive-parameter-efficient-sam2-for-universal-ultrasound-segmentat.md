@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "UniUltra: Interactive Parameter-Efficient SAM2 for Universal Ultrasound
-Segmentation"
+title: "UniUltra: Interactive Parameter-Efficient SAM2 for Universal Ultrasound Segmentation"
 authors:
   - Li, Yue
   - Xu, Qingsong

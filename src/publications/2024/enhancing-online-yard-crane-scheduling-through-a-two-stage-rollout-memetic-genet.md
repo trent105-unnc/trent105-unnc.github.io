@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Enhancing online yard crane scheduling through a two-stage rollout memetic
-genetic programming
+title: Enhancing online yard crane scheduling through a two-stage rollout memetic genetic programming
 authors:
   - Jin, Chenwei
   - Bai, Ruibin
@@ -18,7 +17,7 @@ year: 2024
 doi: https://doi.org/10.1007/s12293-024-00424-4
 openalex_id: W4401925239
 venue: Memetic Computing
-abstract_screenshot: 
+abstract_screenshot: enhancing-online-yard-crane-scheduling-through-a-two-stage-rollout-memetic-genet.png
 keywords:
   - Yard
   - Scheduling (production processes)
@@ -30,4 +29,5 @@ keywords:
   - Distributed computing
   - Operations management
   - Engineering
+
 ---

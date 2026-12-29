@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Depression diagnosis through emotional induction and physiological signals: A
-systematic review"
+title: "Depression diagnosis through emotional induction and physiological signals: A systematic review"
 authors:
   - Liu, Jing
   - He, Xiangjian

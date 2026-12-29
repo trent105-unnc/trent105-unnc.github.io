@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: CycleGAN Based Motion Artifact Cancellation for Photoplethysmography Wearable
-Device
+title: CycleGAN Based Motion Artifact Cancellation for Photoplethysmography Wearable Device
 authors:
   - Long, Nguyen Mai Hoang
   - Kim, Jong Jin

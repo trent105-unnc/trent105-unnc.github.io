@@ -1,8 +1,9 @@
 name: Deploy to EdgeOne Pages
 
 # Builds the site here and uploads .output/public to EdgeOne Pages (direct
-# upload): production on every push to main, or manually from the Actions tab
-# (any other branch → preview; the "environment" input overrides this).
+# upload): production on every push to main and every Monday 00:00 UTC, or
+# manually from the Actions tab (any other branch → preview; the
+# "environment" input overrides this).
 # Requires the EDGEONE_API_TOKEN repository secret. The project name comes
 # from the EDGEONE_PROJECT_NAME repository variable (default: trent105-unnc).
 on:
@@ -17,6 +18,10 @@ on:
       - 'pnpm-workspace.yaml'
       - 'tsconfig.json'
       - '.github/workflows/edgeone.yml'
+  schedule:
+    # Weekly production redeploy with whatever the Sunday "Sync publications"
+    # workflow committed; this workflow never syncs.
+    - cron: "0 0 * * 1" # Mondays 00:00 UTC
   workflow_dispatch:
     inputs:
       environment:
@@ -62,12 +67,6 @@ jobs:
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
-
-      - name: Sync publications from OpenAlex
-        uses: markuxt/sync-publications@main
-        with:
-          ror_id: 'https://ror.org/03y4dt428'
-          contact_email: 'DigitalPort.Lab@nottingham.edu.cn'
 
       - name: Generate static site
         run: pnpm run generate

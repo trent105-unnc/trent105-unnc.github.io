@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "TAFFIES: Tailored Automated Feedback Framework for Developing Integrated and
-Extensible Feedback Systems"
+title: "TAFFIES: Tailored Automated Feedback Framework for Developing Integrated and Extensible Feedback Systems"
 authors:
   - Pike, Matthew
   - Lee, Boon Giin

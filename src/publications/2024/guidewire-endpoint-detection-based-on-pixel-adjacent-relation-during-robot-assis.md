@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Guidewire Endpoint Detection Based on Pixel‐Adjacent Relation during
-Robot‐Assisted Intravascular Catheterization: In Vivo Mammalian Models"
+title: "Guidewire Endpoint Detection Based on Pixel‐Adjacent Relation during Robot‐Assisted Intravascular Catheterization: In Vivo Mammalian Models"
 authors:
   - Du, Wenjing
   - Yi, Guanlin

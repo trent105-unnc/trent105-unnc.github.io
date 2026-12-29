@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Robust Detection and Optimization Approach for Delayed Measurements in UWB
-Particle-Filter-Based Indoor Positioning
+title: A Robust Detection and Optimization Approach for Delayed Measurements in UWB Particle-Filter-Based Indoor Positioning
 authors:
   - Zhou, Ning
   - Lau, Lawrence

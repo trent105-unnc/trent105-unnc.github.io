@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Guest editorial: Big data technologies and applications in Web 3.0 – trends and
-challenges"
+title: "Guest editorial: Big data technologies and applications in Web 3.0 – trends and challenges"
 authors:
   - Tan, Zhiyuan
   - Moustafa, Nour

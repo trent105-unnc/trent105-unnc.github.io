@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Energy Efficiency Optimization of FPGA-based CNN Accelerators with Full Data
-Reuse and VFS
+title: Energy Efficiency Optimization of FPGA-based CNN Accelerators with Full Data Reuse and VFS
 authors:
   - Jiang, Weixiong
   - Yu, Heng

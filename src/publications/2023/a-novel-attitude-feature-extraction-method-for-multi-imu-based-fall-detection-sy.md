@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Novel Attitude Feature Extraction Method for Multi-IMU Based Fall Detection
-System
+title: A Novel Attitude Feature Extraction Method for Multi-IMU Based Fall Detection System
 authors:
   - Chai, Xiaoqing
   - Lee, Boon Giin

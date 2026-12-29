@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Hierarchical Cooperative Genetic Programming for Complex Piecewise Symbolic
-Regression
+title: A Hierarchical Cooperative Genetic Programming for Complex Piecewise Symbolic Regression
 authors:
   - Chen, Xinan
   - Yi, Wenjie

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Online Bayesian Approximation Based Uncertainty Aware Model for Ophthalmic Image
-Segmentation
+title: Online Bayesian Approximation Based Uncertainty Aware Model for Ophthalmic Image Segmentation
 authors:
   - Zhang, Yinglin
   - Higashita, Risa

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Enhancing Learning Through a Web-Based OER: Application of Metamorphic Testing
-to John the Ripper"
+title: "Enhancing Learning Through a Web-Based OER: Application of Metamorphic Testing to John the Ripper"
 authors:
   - Song, Lindsay Elle Chiara
   - Lee, Aaron

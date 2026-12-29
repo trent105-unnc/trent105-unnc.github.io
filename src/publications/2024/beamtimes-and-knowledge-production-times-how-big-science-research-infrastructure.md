@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Beamtimes and knowledge production times: how big-science research
-infrastructures shape nations’ domestic and international science production"
+title: "Beamtimes and knowledge production times: how big-science research infrastructures shape nations’ domestic and international science production"
 authors:
   - Yang, Xiyi
   - Zhou, Xiaoyu

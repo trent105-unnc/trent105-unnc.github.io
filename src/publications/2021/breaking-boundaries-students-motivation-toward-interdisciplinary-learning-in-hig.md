@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Breaking Boundaries: Students' Motivation Toward Interdisciplinary Learning in
-Higher Education"
+title: "Breaking Boundaries: Students' Motivation Toward Interdisciplinary Learning in Higher Education"
 authors:
   - Gill, Amarpreet
   - Irwin, Derek

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Elongated Physiological Structure Segmentation via Spatial and Scale
-Uncertainty-Aware Network
+title: Elongated Physiological Structure Segmentation via Spatial and Scale Uncertainty-Aware Network
 authors:
   - Zhang, Yinglin
   - Xi, Ruiling

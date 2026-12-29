@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: New Urban Land Use Layout Modelling System Based on Wave Function Collapse
-Algorithm
+title: New Urban Land Use Layout Modelling System Based on Wave Function Collapse Algorithm
 authors:
   - Shen, Jie
   - Wang, Rui

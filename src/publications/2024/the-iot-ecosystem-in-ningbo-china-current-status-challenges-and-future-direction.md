@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The IoT ecosystem in Ningbo, China: current status, challenges, and future
-directions"
+title: "The IoT ecosystem in Ningbo, China: current status, challenges, and future directions"
 authors:
   - Wang, Steven Peng
   - Yu, Heng

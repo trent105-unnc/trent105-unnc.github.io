@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: On-Demand Provisioning of Wearable Sensors Data Processing Services in Edge
-Computing
+title: On-Demand Provisioning of Wearable Sensors Data Processing Services in Edge Computing
 authors:
   - Nkenyereye, Lionel
   - Lee, Boon Giin

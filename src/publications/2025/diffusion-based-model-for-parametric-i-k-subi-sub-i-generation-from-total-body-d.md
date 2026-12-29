@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Diffusion-Based Model for Parametric <i> K <sub>i</sub> </i> Generation From
-Total-Body Dynamic PET of Short-Duration Scan
+title: Diffusion-Based Model for Parametric <i> K <sub>i</sub> </i> Generation From Total-Body Dynamic PET of Short-Duration Scan
 authors:
   - Wen, Meiyuan
   - Wu, Yaping

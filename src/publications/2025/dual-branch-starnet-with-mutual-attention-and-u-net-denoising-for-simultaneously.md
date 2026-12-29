@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Dual-Branch StarNet with Mutual Attention and U-Net Denoising for Simultaneously
-Recognizing Keywords and Speakers
+title: Dual-Branch StarNet with Mutual Attention and U-Net Denoising for Simultaneously Recognizing Keywords and Speakers
 authors:
   - He, Yuting
   - Li, Chengtai

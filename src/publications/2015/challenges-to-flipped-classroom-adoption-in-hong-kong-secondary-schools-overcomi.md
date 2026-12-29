@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Challenges to flipped classroom adoption in Hong Kong secondary schools:
-Overcoming the first- and second- order barriers to change"
+title: "Challenges to flipped classroom adoption in Hong Kong secondary schools: Overcoming the first- and second- order barriers to change"
 authors:
   - Wang, Tianchong
   - Jong, Morris Siu–Yung

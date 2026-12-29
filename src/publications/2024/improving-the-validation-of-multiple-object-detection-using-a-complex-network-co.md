@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Improving the validation of multiple-object detection using a
-complex-network-community-based relevance metric
+title: Improving the validation of multiple-object detection using a complex-network-community-based relevance metric
 authors:
   - Qiu, Kun
   - Poon, Pak‐Lok

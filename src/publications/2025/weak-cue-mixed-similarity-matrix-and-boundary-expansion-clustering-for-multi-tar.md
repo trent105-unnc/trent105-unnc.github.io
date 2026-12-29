@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Weak-Cue Mixed Similarity Matrix and Boundary Expansion Clustering for
-Multi-Target Multi-Camera Tracking Systems in Highway Scenarios
+title: Weak-Cue Mixed Similarity Matrix and Boundary Expansion Clustering for Multi-Target Multi-Camera Tracking Systems in Highway Scenarios
 authors:
   - Chan, Sixian
   - Ni, Shenghao
@@ -22,7 +21,7 @@ year: 2025
 doi: https://doi.org/10.3390/electronics14091896
 openalex_id: W4410160240
 venue: Electronics
-abstract_screenshot: 
+abstract_screenshot: weak-cue-mixed-similarity-matrix-and-boundary-expansion-clustering-for-multi-tar.png
 keywords:
   - Cluster analysis
   - Similarity (geometry)
@@ -37,6 +36,7 @@ keywords:
   - Image (mathematics)
   - Mathematical analysis
   - Materials science
+
 ---
 
 In highway scenarios, factors such as high-speed vehicle movement, lighting conditions, and positional changes significantly affect the quality of trajectories in multi-object tracking. This, in turn, impacts the trajectory clustering process within the multi-target multi-camera tracking (MTMCT) system. To address this challenge, we present the weak-cue mixed similarity matrix and boundary expansion clustering (WCBE) MTMCT system. First, the weak-cue mixed similarity matrix (WCMSM) enhances the original trajectory features by incorporating weak cues. Then, considering the practical scene and incorporating richer information, the boundary expansion clustering (BEC) algorithm improves trajectory clustering performance by taking the distribution of trajectory observation points into account. Finally, to validate the effectiveness of our proposed method, we conduct experiments on both the Highway Surveillance Traffic (HST) dataset developed by our team and the public CityFlow dataset. The results demonstrate promising outcomes, validating the efficacy of our approach.

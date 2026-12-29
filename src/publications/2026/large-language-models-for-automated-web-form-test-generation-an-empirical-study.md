@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Large Language Models for Automated Web-Form-Test Generation: An Empirical
-Study — RCR Report"
+title: "Large Language Models for Automated Web-Form-Test Generation: An Empirical Study — RCR Report"
 authors:
   - Li, Tao
   - Cui, Chenhui

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Learning Transferable PV Siting Logic from Urban Deployment Patterns with
-Explainable Deep Learning
+title: Learning Transferable PV Siting Logic from Urban Deployment Patterns with Explainable Deep Learning
 authors:
   - Shen, Jie
   - Zheng, Fanghao

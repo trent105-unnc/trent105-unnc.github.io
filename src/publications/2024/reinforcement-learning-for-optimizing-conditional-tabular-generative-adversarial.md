@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Reinforcement Learning for Optimizing Conditional Tabular Generative Adversarial
-Networks Hyperparameters in Financial Fraud Detection
+title: Reinforcement Learning for Optimizing Conditional Tabular Generative Adversarial Networks Hyperparameters in Financial Fraud Detection
 authors:
   - Cheah, Patience Chew Yee
   - Yang, Yue

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Data-Driven Genetic Programming Heuristic for Real-World Dynamic Seaport
-Container Terminal Truck Dispatching
+title: A Data-Driven Genetic Programming Heuristic for Real-World Dynamic Seaport Container Terminal Truck Dispatching
 authors:
   - Chen, Xinan
   - Bai, Ruibin

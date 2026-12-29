@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "MAHJONG: An Augmented Reality Rehabilitation Serious Game for Motor-Cognitive
-Dual-Task Training in Older Adults"
+title: "MAHJONG: An Augmented Reality Rehabilitation Serious Game for Motor-Cognitive Dual-Task Training in Older Adults"
 authors:
   - Zuo, Yuchang
   - Lee, Boon Giin

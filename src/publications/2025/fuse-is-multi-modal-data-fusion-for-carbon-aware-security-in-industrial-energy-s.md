@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "FUSE-IS: multi-modal data fusion for carbon-aware security in industrial energy
-systems"
+title: "FUSE-IS: multi-modal data fusion for carbon-aware security in industrial energy systems"
 authors:
   - Jiang, Huamao
   - Khan, Fazlullah

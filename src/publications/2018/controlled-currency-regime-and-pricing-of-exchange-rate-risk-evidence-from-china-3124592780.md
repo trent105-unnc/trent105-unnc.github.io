@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: "Controlled Currency Regime and Pricing of Exchange Rate Risk: Evidence From
-China"
+title: "Controlled Currency Regime and Pricing of Exchange Rate Risk: Evidence From China"
 authors:
   - Hua, Xiuping
   - Huang, Wei

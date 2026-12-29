@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "ALDII: Adaptive Learning-based Document Image Inpainting to enhance the
-handwritten Chinese character legibility of human and machine"
+title: "ALDII: Adaptive Learning-based Document Image Inpainting to enhance the handwritten Chinese character legibility of human and machine"
 authors:
   - Mao, Qinglin
   - Li, Jingjin

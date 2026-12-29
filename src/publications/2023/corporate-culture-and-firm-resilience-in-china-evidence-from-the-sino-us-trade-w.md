@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Corporate culture and firm resilience in China: Evidence from the Sino-US trade
-war"
+title: "Corporate culture and firm resilience in China: Evidence from the Sino-US trade war"
 authors:
   - Cheng, Sirui
   - Hua, Xiuping

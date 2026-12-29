@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "An Extended Abstract of “Dynamic Random Testing of Web Services: A Methodology
-and Evaluation”"
+title: "An Extended Abstract of “Dynamic Random Testing of Web Services: A Methodology and Evaluation”"
 authors:
   - Sun, Chang‐ai
   - Dai, Hepeng

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Eco-friendly production of AgNPs by ultrasound-intensified continuous method,
-and process evaluation via life cycle assessment and machine learning
+title: Eco-friendly production of AgNPs by ultrasound-intensified continuous method, and process evaluation via life cycle assessment and machine learning
 authors:
   - Hu, Juncheng
   - Nie, Wenyu

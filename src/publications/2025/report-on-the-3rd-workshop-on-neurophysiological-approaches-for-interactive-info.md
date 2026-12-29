@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Report on the 3rd Workshop on NeuroPhysiological Approaches for Interactive
-Information Retrieval (NeuroPhysIIR 2025) at SIGIR CHIIR 2025
+title: Report on the 3rd Workshop on NeuroPhysiological Approaches for Interactive Information Retrieval (NeuroPhysIIR 2025) at SIGIR CHIIR 2025
 authors:
   - Spina, Damiano
   - Gwizdka, Jacek

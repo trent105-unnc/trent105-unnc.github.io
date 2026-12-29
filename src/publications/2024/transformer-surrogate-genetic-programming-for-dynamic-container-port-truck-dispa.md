@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Transformer Surrogate Genetic Programming for Dynamic Container Port Truck
-Dispatching
+title: Transformer Surrogate Genetic Programming for Dynamic Container Port Truck Dispatching
 authors:
   - Chen, Xinan
   - Dong, Jing

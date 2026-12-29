@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "From Robots to Creatures: The Influence of Pedagogical Agent Design on Student
-Motivation and Learning in IVR Education"
+title: "From Robots to Creatures: The Influence of Pedagogical Agent Design on Student Motivation and Learning in IVR Education"
 authors:
   - Sun, Linjing
   - Lee, Boon Giin

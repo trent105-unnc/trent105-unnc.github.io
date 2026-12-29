@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Investigation of traffic radar coverage efficiency under different placement
-strategies
+title: Investigation of traffic radar coverage efficiency under different placement strategies
 authors:
   - Yao, Shun
   - Zhou, Jin

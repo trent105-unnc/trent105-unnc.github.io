@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Supporting Computer Science Student Reading through Multimodal Engagement
-Interfaces
+title: Supporting Computer Science Student Reading through Multimodal Engagement Interfaces
 authors:
   - Pike, Matthew
   - Shen, Kejia

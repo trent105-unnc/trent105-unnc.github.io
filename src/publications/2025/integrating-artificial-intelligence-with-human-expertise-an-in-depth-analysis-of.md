@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Integrating Artificial Intelligence with Human Expertise: An In-depth Analysis
-of ChatGPT's Capabilities in Generating Metamorphic Relations"
+title: "Integrating Artificial Intelligence with Human Expertise: An In-depth Analysis of ChatGPT's Capabilities in Generating Metamorphic Relations"
 authors:
   - Zhang, Yifan
   - Towey, Dave

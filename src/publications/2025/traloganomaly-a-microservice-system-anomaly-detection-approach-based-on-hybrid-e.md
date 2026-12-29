@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "TraLogAnomaly: A microservice system anomaly detection approach based on hybrid
-event sequences"
+title: "TraLogAnomaly: A microservice system anomaly detection approach based on hybrid event sequences"
 authors:
   - Wei, Xinjie
   - Sun, Chang‐ai

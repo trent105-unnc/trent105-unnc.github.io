@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Soft clustering-based scenario bundling for a progressive hedging heuristic in
-stochastic service network design
+title: Soft clustering-based scenario bundling for a progressive hedging heuristic in stochastic service network design
 authors:
   - Jiang, Xiaoping
   - Bai, Ruibin

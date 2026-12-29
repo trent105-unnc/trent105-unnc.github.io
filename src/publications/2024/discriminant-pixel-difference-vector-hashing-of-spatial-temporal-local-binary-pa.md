@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Discriminant Pixel-Difference Vector Hashing of Spatial-Temporal Local Binary
-Patterns for Dynamic Texture Recognition
+title: Discriminant Pixel-Difference Vector Hashing of Spatial-Temporal Local Binary Patterns for Dynamic Texture Recognition
 authors:
   - Ding, Ruxin
   - Ren, Jianfeng

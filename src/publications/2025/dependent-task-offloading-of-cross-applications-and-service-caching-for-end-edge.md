@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Dependent Task Offloading of Cross-Applications and Service Caching for
-End–Edge–Cloud Computing in Consumer Electronics
+title: Dependent Task Offloading of Cross-Applications and Service Caching for End–Edge–Cloud Computing in Consumer Electronics
 authors:
   - Wang, Min
   - Xie, Qin

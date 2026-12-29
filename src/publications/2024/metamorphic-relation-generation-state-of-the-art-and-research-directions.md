@@ -23,7 +23,7 @@ year: 2024
 doi: https://doi.org/10.1145/3708521
 openalex_id: W4405543795
 venue: ACM Transactions on Software Engineering and Methodology
-abstract_screenshot: 
+abstract_screenshot: metamorphic-relation-generation-state-of-the-art-and-research-directions.png
 keywords:
   - Computer science
   - Relation (database)
@@ -33,6 +33,7 @@ keywords:
   - Programming language
   - Geochemistry
   - Data mining
+
 ---
 
 Metamorphic testing has become one mainstream technique to address the notorious oracle problem in software testing, thanks to its great successes in revealing real-life bugs in a wide variety of software systems. Metamorphic relations, the core component of metamorphic testing, have continuously attracted research interests from both academia and industry. In the last decade, a rapidly increasing number of studies have been conducted to systematically generate metamorphic relations from various sources and for different application domains. In this article, based on the systematic review on the state of the art for metamorphic relations’ generation, we summarize and highlight visions for further advancing the theory and techniques for identifying and constructing metamorphic relations and discuss promising research directions in related areas.

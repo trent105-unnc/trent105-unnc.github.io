@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Identifying crowdfunding storytellers who deliver successful projects: a
-machine learning approach"
+title: "Identifying crowdfunding storytellers who deliver successful projects: a machine learning approach"
 authors:
   - Ardakani, Saeid Pourroostaei
   - Hu, Jianwei

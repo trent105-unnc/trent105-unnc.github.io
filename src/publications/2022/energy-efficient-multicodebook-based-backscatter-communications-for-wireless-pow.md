@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Energy-Efficient Multicodebook-Based Backscatter Communications for
-Wireless-Powered Networks
+title: Energy-Efficient Multicodebook-Based Backscatter Communications for Wireless-Powered Networks
 authors:
   - Zhang, Yufan
   - Liu, Xiaoying

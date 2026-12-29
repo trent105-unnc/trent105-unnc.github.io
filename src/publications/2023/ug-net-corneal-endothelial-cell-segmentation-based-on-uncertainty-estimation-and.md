@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "UG-Net: Corneal Endothelial Cell Segmentation Based on Uncertainty Estimation
-and Soft Spatial Attention"
+title: "UG-Net: Corneal Endothelial Cell Segmentation Based on Uncertainty Estimation and Soft Spatial Attention"
 authors:
   - Zhang, Yinglin
   - Wang, Wei

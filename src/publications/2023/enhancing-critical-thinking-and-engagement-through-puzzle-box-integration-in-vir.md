@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Enhancing Critical Thinking and Engagement through Puzzle Box Integration in
-Virtual Reality-based Digital Game-Based Learning
+title: Enhancing Critical Thinking and Engagement through Puzzle Box Integration in Virtual Reality-based Digital Game-Based Learning
 authors:
   - Lee, Boon Giin
   - Tang, Huimin

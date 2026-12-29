@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Poster: Is Euclidean Distance the best Distance Measurement for Adaptive Random
-Testing?"
+title: "Poster: Is Euclidean Distance the best Distance Measurement for Adaptive Random Testing?"
 authors:
   - Huang, Rubing
   - Cui, Chenhui

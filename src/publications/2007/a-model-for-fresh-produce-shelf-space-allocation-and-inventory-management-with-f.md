@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Model for Fresh Produce Shelf-Space Allocation and Inventory Management with
-Freshness-Condition-Dependent Demand
+title: A Model for Fresh Produce Shelf-Space Allocation and Inventory Management with Freshness-Condition-Dependent Demand
 authors:
   - Bai, Ruibin
   - Kendall, Graham

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Exchange Rate Risk, Transmission Channels, and Asset Returns: Evidence from
-China"
+title: "Exchange Rate Risk, Transmission Channels, and Asset Returns: Evidence from China"
 authors:
   - Hua, Xiuping
   - Huang, Wei

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "ABUSDet: A Novel 2.5D deep learning model for automated breast ultrasound tumor
-detection"
+title: "ABUSDet: A Novel 2.5D deep learning model for automated breast ultrasound tumor detection"
 authors:
   - Song, Xudong
   - Lu, Xiaoyang

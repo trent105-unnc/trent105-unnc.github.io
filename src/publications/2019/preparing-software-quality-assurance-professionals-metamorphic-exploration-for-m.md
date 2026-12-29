@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Preparing Software Quality Assurance Professionals: Metamorphic Exploration for
-Machine Learning"
+title: "Preparing Software Quality Assurance Professionals: Metamorphic Exploration for Machine Learning"
 authors:
   - Yang, Sen
   - Towey, Dave

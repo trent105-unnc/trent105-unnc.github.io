@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "FEGAN: A Feature-Oriented Enhanced GAN for Enhancing Thermal Image
-Super-Resolution"
+title: "FEGAN: A Feature-Oriented Enhanced GAN for Enhancing Thermal Image Super-Resolution"
 authors:
   - Zhu, Linzhen
   - Wu, Renjie

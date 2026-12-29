@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A metamorphic testing approach for supporting program repair without the need
-for a test oracle
+title: A metamorphic testing approach for supporting program repair without the need for a test oracle
 authors:
   - Jiang, Mingyue
   - Chen, Tsong Yueh

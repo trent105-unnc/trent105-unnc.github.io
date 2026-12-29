@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "AOS: An Automated Overclocking System for High-Performance CNN Accelerator
-Through Timing Delay Measurement on FPGA"
+title: "AOS: An Automated Overclocking System for High-Performance CNN Accelerator Through Timing Delay Measurement on FPGA"
 authors:
   - Jiang, Weixiong
   - Yu, Heng

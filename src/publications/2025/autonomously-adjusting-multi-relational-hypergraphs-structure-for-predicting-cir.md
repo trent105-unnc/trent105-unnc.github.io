@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Autonomously Adjusting Multi-Relational Hypergraphs Structure for Predicting
-circRNA-MiRNA Associations
+title: Autonomously Adjusting Multi-Relational Hypergraphs Structure for Predicting circRNA-MiRNA Associations
 authors:
   - Yin, Wenjing
   - Wang, Shudong

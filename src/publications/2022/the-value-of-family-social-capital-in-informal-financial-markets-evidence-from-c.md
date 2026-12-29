@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The value of family social capital in informal financial markets: Evidence from
-China"
+title: "The value of family social capital in informal financial markets: Evidence from China"
 authors:
   - Li, Wanning
   - Hua, Xiuping

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Metamorphic testing: A new student engagement approach for a new software
-testing paradigm"
+title: "Metamorphic testing: A new student engagement approach for a new software testing paradigm"
 authors:
   - Towey, Dave
   - Chen, Tsong Yueh

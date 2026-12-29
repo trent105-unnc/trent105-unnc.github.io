@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Spot Electricity Market Bidding Strategy Optimization Based on Risk Analysis
-with Reinforcement Learning
+title: Spot Electricity Market Bidding Strategy Optimization Based on Risk Analysis with Reinforcement Learning
 authors:
   - Yu, Yuan
   - Li, Kengjie

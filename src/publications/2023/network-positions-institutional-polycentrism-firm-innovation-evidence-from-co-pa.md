@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Network Positions, Institutional Polycentrism, Firm Innovation: Evidence from
-Co-Patenting Activity"
+title: "Network Positions, Institutional Polycentrism, Firm Innovation: Evidence from Co-Patenting Activity"
 authors:
   - YANG, Qinjie
   - Cao, Cong

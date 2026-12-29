@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The Effects of Anti-corruption Campaign on Research Grant Reimbursement:
-Regression Discontinuity Evidence from China"
+title: "The Effects of Anti-corruption Campaign on Research Grant Reimbursement: Regression Discontinuity Evidence from China"
 authors:
   - Tang, Li
   - Cao, Cong

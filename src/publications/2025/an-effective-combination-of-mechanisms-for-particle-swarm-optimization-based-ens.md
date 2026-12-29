@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: An effective combination of mechanisms for particle swarm optimization-based
-ensemble strategy
+title: An effective combination of mechanisms for particle swarm optimization-based ensemble strategy
 authors:
   - Hong, Libin
   - Gu, Zhantao

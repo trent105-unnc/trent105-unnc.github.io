@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Container port truck dispatching optimization using Real2Sim based deep
-reinforcement learning
+title: Container port truck dispatching optimization using Real2Sim based deep reinforcement learning
 authors:
   - Jin, Jiahuan
   - Cui, Tianxiang

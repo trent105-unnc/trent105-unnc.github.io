@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Medical chief complaint classification with hierarchical structure of label
-descriptions
+title: Medical chief complaint classification with hierarchical structure of label descriptions
 authors:
   - Zhang, Zibo
   - Lu, Zheng

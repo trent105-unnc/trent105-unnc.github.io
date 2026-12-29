@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Cooperative Double-Layer Genetic Programming Hyper-Heuristic for Online
-Container Terminal Truck Dispatching
+title: Cooperative Double-Layer Genetic Programming Hyper-Heuristic for Online Container Terminal Truck Dispatching
 authors:
   - Chen, Xinan
   - Bai, Ruibin

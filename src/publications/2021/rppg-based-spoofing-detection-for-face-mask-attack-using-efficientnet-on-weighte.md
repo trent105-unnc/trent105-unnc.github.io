@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: rPPG-Based Spoofing Detection for Face Mask Attack using Efficientnet on
-Weighted Spatial-Temporal Representation
+title: rPPG-Based Spoofing Detection for Face Mask Attack using Efficientnet on Weighted Spatial-Temporal Representation
 authors:
   - Yao, Chenglin
   - Wang, Shihe

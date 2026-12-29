@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Scale Optimization Using Evolutionary Reinforcement Learning for Object
-Detection on Drone Imagery
+title: Scale Optimization Using Evolutionary Reinforcement Learning for Object Detection on Drone Imagery
 authors:
   - Zhang, Jialu
   - Yang, Xiaoying

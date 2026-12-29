@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Short-Term and Long-Term Throughput Maximization in Mobile Wireless-Powered
-Internet of Things
+title: Short-Term and Long-Term Throughput Maximization in Mobile Wireless-Powered Internet of Things
 authors:
   - Zheng, Kechen
   - Luo, Rongwei

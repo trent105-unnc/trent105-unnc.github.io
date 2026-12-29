@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Sensor Networks and Personal Health Data Management: Software Engineering
-Challenges"
+title: "Sensor Networks and Personal Health Data Management: Software Engineering Challenges"
 authors:
   - Zhang, X.
   - Zhang, Jialu

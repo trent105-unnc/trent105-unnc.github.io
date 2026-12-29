@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: "Advancing Container Port Traffic Simulation: A Data-Driven Machine Learning
-Approach in Sparse Data Environments"
+title: "Advancing Container Port Traffic Simulation: A Data-Driven Machine Learning Approach in Sparse Data Environments"
 authors:
   - Chen, Xinan
   - Qu, Rong

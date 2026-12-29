@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Dynamic Multimodal Fusion for Real-Time Lung Cancer Diagnostics in IoMT-Enabled
-Healthcare
+title: Dynamic Multimodal Fusion for Real-Time Lung Cancer Diagnostics in IoMT-Enabled Healthcare
 authors:
   - Ping, Wei
   - Sun, Qihang

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Log‐based anomaly detection for distributed systems: State of the art, industry
-experience, and open issues"
+title: "Log‐based anomaly detection for distributed systems: State of the art, industry experience, and open issues"
 authors:
   - Wei, Xinjie
   - Wang, Jie

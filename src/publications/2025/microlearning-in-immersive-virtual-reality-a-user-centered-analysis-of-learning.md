@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Microlearning in Immersive Virtual Reality: A User-Centered Analysis of
-Learning Interfaces"
+title: "Microlearning in Immersive Virtual Reality: A User-Centered Analysis of Learning Interfaces"
 authors:
   - Gill, Amarpreet
   - Irwin, Derek

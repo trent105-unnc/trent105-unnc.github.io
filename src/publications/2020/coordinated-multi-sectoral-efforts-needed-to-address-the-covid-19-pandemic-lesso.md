@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Coordinated multi-sectoral efforts needed to address the COVID-19 pandemic:
-lessons from China and the United States"
+title: "Coordinated multi-sectoral efforts needed to address the COVID-19 pandemic: lessons from China and the United States"
 authors:
   - Chen, Zhuo
   - Cao, Cong

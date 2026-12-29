@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Enhancing Container Port Traffic Simulation by Data-Driven Learning-Based Method
-with Sparse Data
+title: Enhancing Container Port Traffic Simulation by Data-Driven Learning-Based Method with Sparse Data
 authors:
   - Chen, Xinan
   - Qu, Rong

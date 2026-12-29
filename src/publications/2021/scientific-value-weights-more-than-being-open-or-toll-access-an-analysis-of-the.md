@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Scientific Value Weights more than Being Open or Toll Access: An analysis of
-the OA advantage in <i>Nature</i> and <i>Science</i>"
+title: "Scientific Value Weights more than Being Open or Toll Access: An analysis of the OA advantage in <i>Nature</i> and <i>Science</i>"
 authors:
   - Wang, Howell Y.
   - Wei, Shelia X.

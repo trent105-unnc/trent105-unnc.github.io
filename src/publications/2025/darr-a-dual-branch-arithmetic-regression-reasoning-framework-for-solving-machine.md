@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "DARR: A Dual-Branch Arithmetic Regression Reasoning Framework for Solving
-Machine Number Reasoning"
+title: "DARR: A Dual-Branch Arithmetic Regression Reasoning Framework for Solving Machine Number Reasoning"
 authors:
   - Li, Chengtai
   - Tan, Yee Yang

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Exploring the Black-Box: Testing Image Synthesis Systems through Metamorphic
-Exploration"
+title: "Exploring the Black-Box: Testing Image Synthesis Systems through Metamorphic Exploration"
 authors:
   - Zhang, Yihan
   - Ying, Zhihao

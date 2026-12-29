@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Sensor Networks and Data Management in Healthcare: Emerging Technologies and
-New Challenges"
+title: "Sensor Networks and Data Management in Healthcare: Emerging Technologies and New Challenges"
 authors:
   - Pike, Matthew
   - Mustafa, Nasser

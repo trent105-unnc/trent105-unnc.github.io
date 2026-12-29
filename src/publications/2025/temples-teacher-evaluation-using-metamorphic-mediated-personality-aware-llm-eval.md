@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "TEMPLEs: Teacher Evaluation using Metamorphic-mediated Personality-aware LLM
-Evaluators"
+title: "TEMPLEs: Teacher Evaluation using Metamorphic-mediated Personality-aware LLM Evaluators"
 authors:
   - Towey, Dave
   - Bellotti, Anthony

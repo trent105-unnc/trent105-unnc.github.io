@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A comprehensive study on the interplay between dataset characteristics and
-oversampling methods
+title: A comprehensive study on the interplay between dataset characteristics and oversampling methods
 authors:
   - Yang, Yue
   - Fang, Tangtangfang

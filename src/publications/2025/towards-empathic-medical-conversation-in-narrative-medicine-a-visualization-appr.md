@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Towards empathic medical conversation in Narrative Medicine: A visualization
-approach based on intelligence augmentation"
+title: "Towards empathic medical conversation in Narrative Medicine: A visualization approach based on intelligence augmentation"
 authors:
   - Ma, Hua
   - Law, Effie Lai‐Chong

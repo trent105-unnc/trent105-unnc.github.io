@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A hyper-heuristic with two guidance indicators for bi-objective mixed-shift
-vehicle routing problem with time windows
+title: A hyper-heuristic with two guidance indicators for bi-objective mixed-shift vehicle routing problem with time windows
 authors:
   - Chen, Binhui
   - Qu, Rong

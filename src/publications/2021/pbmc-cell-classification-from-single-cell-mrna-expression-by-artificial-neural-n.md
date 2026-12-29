@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: PBMC Cell Classification from Single Cell mRNA Expression by Artificial Neural
-Networks, Profiles, Gene Markers, and Protein Markers
+title: PBMC Cell Classification from Single Cell mRNA Expression by Artificial Neural Networks, Profiles, Gene Markers, and Protein Markers
 authors:
   - Lyu, Minjie
   - Zhang, Yihan

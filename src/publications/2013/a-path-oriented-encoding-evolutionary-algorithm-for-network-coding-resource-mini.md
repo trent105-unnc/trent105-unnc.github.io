@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A path-oriented encoding evolutionary algorithm for network coding resource
-minimization
+title: A path-oriented encoding evolutionary algorithm for network coding resource minimization
 authors:
   - Xing, Huanlai
   - Qu, Rong

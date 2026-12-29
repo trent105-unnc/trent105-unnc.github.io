@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: "Accompanying Dataset For: A Monte Carlo Method For Metamorphic Testing Of
-Machine Translation Services"
+title: "Accompanying Dataset For: A Monte Carlo Method For Metamorphic Testing Of Machine Translation Services"
 authors:
   - Pesu, Daniel
   - Zhou, Zhi Quan

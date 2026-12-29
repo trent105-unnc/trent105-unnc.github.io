@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: "TransformCode: A Contrastive Learning Framework for Code Embedding via Subtree
-Transformation"
+title: "TransformCode: A Contrastive Learning Framework for Code Embedding via Subtree Transformation"
 authors:
   - Xian, Zixiang
   - Huang, Rubing

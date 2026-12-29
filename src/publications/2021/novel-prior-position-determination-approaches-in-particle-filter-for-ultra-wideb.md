@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Novel prior position determination approaches in particle filter for ultra
-wideband (UWB)‐based indoor positioning
+title: Novel prior position determination approaches in particle filter for ultra wideband (UWB)‐based indoor positioning
 authors:
   - Zhou, Ning
   - Lau, Lawrence

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Big data challenges in overcoming China’s water and air pollution: relevant
-data and indicators"
+title: "Big data challenges in overcoming China’s water and air pollution: relevant data and indicators"
 authors:
   - Zhang, Bo
   - Hughes, Robert M.

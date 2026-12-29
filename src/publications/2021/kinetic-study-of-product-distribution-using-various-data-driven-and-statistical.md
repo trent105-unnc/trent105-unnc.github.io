@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Kinetic Study of Product Distribution Using Various Data-Driven and Statistical
-Models for Fischer–Tropsch Synthesis
+title: Kinetic Study of Product Distribution Using Various Data-Driven and Statistical Models for Fischer–Tropsch Synthesis
 authors:
   - Wang, Yixiao
   - Hu, Jing

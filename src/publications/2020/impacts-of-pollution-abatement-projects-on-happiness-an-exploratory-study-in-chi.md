@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Impacts of pollution abatement projects on happiness: An exploratory study in
-China"
+title: "Impacts of pollution abatement projects on happiness: An exploratory study in China"
 authors:
   - Jin, Zhizhou
   - Zeng, Saixing

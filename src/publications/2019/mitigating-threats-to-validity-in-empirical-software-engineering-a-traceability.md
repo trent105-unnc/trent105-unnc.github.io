@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Mitigating Threats to Validity in Empirical Software Engineering: A
-Traceability Case Study"
+title: "Mitigating Threats to Validity in Empirical Software Engineering: A Traceability Case Study"
 authors:
   - Mustafa, Nasser
   - Labiche, Yvan

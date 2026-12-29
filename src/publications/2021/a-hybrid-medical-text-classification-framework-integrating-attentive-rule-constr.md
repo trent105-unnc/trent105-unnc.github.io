@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "A hybrid medical text classification framework: Integrating attentive rule
-construction and neural network"
+title: "A hybrid medical text classification framework: Integrating attentive rule construction and neural network"
 authors:
   - Li, Xiang
   - Cui, Menglin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Two incentive policies for green shore power system considering multiple
-objectives
+title: Two incentive policies for green shore power system considering multiple objectives
 authors:
   - Zhong, Ziyi
   - Jin, Huan

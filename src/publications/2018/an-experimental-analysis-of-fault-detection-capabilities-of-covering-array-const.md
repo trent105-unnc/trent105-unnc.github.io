@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: An experimental analysis of fault detection capabilities of covering array
-constructors
+title: An experimental analysis of fault detection capabilities of covering array constructors
 authors:
   - Huang, Rubing
   - Zhou, Yunan

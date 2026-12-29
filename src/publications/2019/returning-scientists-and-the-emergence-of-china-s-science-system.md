@@ -15,7 +15,7 @@ year: 2019
 doi: https://doi.org/10.1093/scipol/scz056
 openalex_id: W2993292920
 venue: Science and Public Policy
-abstract_screenshot: 
+abstract_screenshot: returning-scientists-and-the-emergence-of-china-s-science-system.png
 keywords:
   - Publication
   - China
@@ -27,6 +27,7 @@ keywords:
   - Geography
   - Law
   - Engineering
+
 ---
 
 Abstract China’s approach to developing a world-class science system includes a vigorous set of programmes to attract back Chinese researchers who have overseas training and work experience. No analysis is available to show the performance of these mobile researchers. This article attempts to close part of this gap. Using a novel bibliometric approach, we estimate the stocks of overseas Chinese and returnees from the perspective of their publication activities, albeit with some limitations. We show that the share of overseas Chinese scientists in the USA is considerably larger than that in the European Union. We also show that Chinese returnees publish higher impact work and continue to publish more and at the international level than domestic counterparts. Returnees not only tend to publish more, but they are instrumental in linking China into the global network. Indeed, returnees actively co-publish with researchers in their former host system, showing the importance of scientific social capital. Future research will examine the impact of length of stay, among other factors, on such impact and integration.

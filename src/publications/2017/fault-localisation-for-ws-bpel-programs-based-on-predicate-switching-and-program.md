@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Fault localisation for WS-BPEL programs based on predicate switching and program
-slicing
+title: Fault localisation for WS-BPEL programs based on predicate switching and program slicing
 authors:
   - Sun, Chang‐ai
   - Ran, Yufeng

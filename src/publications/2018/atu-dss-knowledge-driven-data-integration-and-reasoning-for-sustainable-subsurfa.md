@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "ATU-DSS: Knowledge-Driven Data Integration and Reasoning for Sustainable
-Subsurface Inter-asset Management"
+title: "ATU-DSS: Knowledge-Driven Data Integration and Reasoning for Sustainable Subsurface Inter-asset Management"
 authors:
   - Wei, Lijun
   - Du, Heshan

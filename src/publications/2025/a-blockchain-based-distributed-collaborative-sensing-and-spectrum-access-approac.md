@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Blockchain-Based Distributed Collaborative Sensing and Spectrum Access
-Approach for Consumer Electronics
+title: A Blockchain-Based Distributed Collaborative Sensing and Spectrum Access Approach for Consumer Electronics
 authors:
   - Peng, Yuhuai
   - Li, Yuan

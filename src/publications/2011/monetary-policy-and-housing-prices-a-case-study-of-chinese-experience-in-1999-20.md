@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Monetary Policy and Housing Prices: A Case Study of Chinese Experience in
-1999-2010"
+title: "Monetary Policy and Housing Prices: A Case Study of Chinese Experience in 1999-2010"
 authors:
   - Zhang, Yanbing
   - Hua, Xiuping

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Short-term electricity load forecasting with multi-frequency reconstruction
-diffusion
+title: Short-term electricity load forecasting with multi-frequency reconstruction diffusion
 authors:
   - Dong, Qi
   - Huang, Rubing

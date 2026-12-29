@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A particle swarm optimization-based ensemble metaheuristic for long-term
-transmission network expansion planning
+title: A particle swarm optimization-based ensemble metaheuristic for long-term transmission network expansion planning
 authors:
   - Hong, Libin
   - Wang, G. Gary

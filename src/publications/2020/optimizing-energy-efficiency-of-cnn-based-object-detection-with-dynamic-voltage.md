@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Optimizing energy efficiency of CNN-based object detection with dynamic voltage
-and frequency scaling
+title: Optimizing energy efficiency of CNN-based object detection with dynamic voltage and frequency scaling
 authors:
   - Jiang, Weixiong
   - Yu, Heng

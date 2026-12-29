@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "From contributors to boundary spanners: Evolving roles of government agencies
-in China’s innovation policy network (1980–2019)"
+title: "From contributors to boundary spanners: Evolving roles of government agencies in China’s innovation policy network (1980–2019)"
 authors:
   - Sun, Yutao
   - Jiang, Lin

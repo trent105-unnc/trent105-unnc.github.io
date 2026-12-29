@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Research diversification and impact: the case of national nanoscience
-development"
+title: "Research diversification and impact: the case of national nanoscience development"
 authors:
   - Herron, Patrick
   - Mehta, Aashish

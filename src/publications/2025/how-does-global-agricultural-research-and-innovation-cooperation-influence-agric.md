@@ -1,8 +1,6 @@
 ---
 _hidden: false
-title: How does global agricultural research and innovation cooperation influence
-agricultural R&amp;I system transformation in the South? Evidence from UK-China
-cooperation
+title: How does global agricultural research and innovation cooperation influence agricultural R&amp;I system transformation in the South? Evidence from UK-China cooperation
 authors:
   - Wu, Bin
   - Cao, Cong

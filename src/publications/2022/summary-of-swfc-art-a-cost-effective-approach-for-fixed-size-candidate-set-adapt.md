@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Summary of SWFC-ART: A Cost-effective Approach for Fixed-Size-Candidate-Set
-Adaptive Random Testing through Small World Graphs"
+title: "Summary of SWFC-ART: A Cost-effective Approach for Fixed-Size-Candidate-Set Adaptive Random Testing through Small World Graphs"
 authors:
   - Ashfaq, Muhammad
   - Huang, Rubing

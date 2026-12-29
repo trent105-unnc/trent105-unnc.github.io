@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Metamorphic Testing of a Steer-by-Wire System: An Intercultural
-Students-as-Partners Collaboration Experience"
+title: "Metamorphic Testing of a Steer-by-Wire System: An Intercultural Students-as-Partners Collaboration Experience"
 authors:
   - Zhang, Yifan
   - Towey, Dave

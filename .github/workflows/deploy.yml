@@ -12,9 +12,9 @@ on:
       - 'app.config.ts'      # App configuration
       - '.github/workflows/deploy.yml' # Workflow file itself
   schedule:
-    # Weekly — re-syncs publications from OpenAlex (inline, below) and redeploys.
-    # Replaces the standalone sync-publications workflow.
-    - cron: "0 0 * * 0" # Sundays 00:00 UTC
+    # Weekly redeploy with whatever the Sunday "Sync publications" workflow
+    # committed; this workflow never syncs.
+    - cron: "0 0 * * 1" # Mondays 00:00 UTC
   workflow_dispatch:
 
 # Sets permissions of GITHUB_TOKEN to allow deployment to GitHub Pages
@@ -51,12 +51,6 @@ jobs:
         run: pnpm install
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Sync publications from OpenAlex
-        uses: markuxt/sync-publications@main
-        with:
-          ror_id: 'https://ror.org/03y4dt428'
-          contact_email: 'DigitalPort.Lab@nottingham.edu.cn'
 
       - name: Compute base URL from repository name
         id: base_url

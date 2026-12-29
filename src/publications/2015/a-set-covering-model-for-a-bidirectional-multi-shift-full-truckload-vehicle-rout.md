@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A set-covering model for a bidirectional multi-shift full truckload vehicle
-routing problem
+title: A set-covering model for a bidirectional multi-shift full truckload vehicle routing problem
 authors:
   - Bai, Ruibin
   - Xue, Ning

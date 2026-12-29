@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Detecting Implicit Security Exceptions Using an Improved Variable-Length
-Sequential Pattern Mining Method
+title: Detecting Implicit Security Exceptions Using an Improved Variable-Length Sequential Pattern Mining Method
 authors:
   - Chen, Jinfu
   - Cai, Saihua

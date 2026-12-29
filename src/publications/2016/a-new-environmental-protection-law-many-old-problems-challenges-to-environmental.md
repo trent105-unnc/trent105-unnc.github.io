@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A New Environmental Protection Law, Many Old Problems? Challenges to
-Environmental Governance in China
+title: A New Environmental Protection Law, Many Old Problems? Challenges to Environmental Governance in China
 authors:
   - Zhang, Bo
   - Cao, Cong

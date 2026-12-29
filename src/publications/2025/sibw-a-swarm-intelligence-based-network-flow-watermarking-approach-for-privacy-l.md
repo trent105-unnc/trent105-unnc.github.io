@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "SIBW: A Swarm Intelligence-Based Network Flow Watermarking Approach for Privacy
-Leakage Detection in Digital Healthcare Systems"
+title: "SIBW: A Swarm Intelligence-Based Network Flow Watermarking Approach for Privacy Leakage Detection in Digital Healthcare Systems"
 authors:
   - Qiao, Sibo
   - Guo, Qiang

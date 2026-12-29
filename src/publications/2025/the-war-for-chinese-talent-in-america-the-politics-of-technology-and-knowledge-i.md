@@ -1,8 +1,6 @@
 ---
 _hidden: false
-title: "The War for Chinese Talent in America: The Politics of Technology and Knowledge
-in Sino-U.S. Relations David Zweig. Ann Arbor, MI: Association for Asian
-Studies, 2024. xxiv + 222 pp. $26.00; £22.00 (pbk). ISBN 9781952636493"
+title: "The War for Chinese Talent in America: The Politics of Technology and Knowledge in Sino-U.S. Relations David Zweig. Ann Arbor, MI: Association for Asian Studies, 2024. xxiv + 222 pp. $26.00; £22.00 (pbk). ISBN 9781952636493"
 authors:
   - Cao, Cong
 authors_orcid:

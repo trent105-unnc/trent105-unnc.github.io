@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Ranking-Based Self-Supervised Representation Learning for Skeleton-Based Action
-Recognition
+title: Ranking-Based Self-Supervised Representation Learning for Skeleton-Based Action Recognition
 authors:
   - Wu, Bizhu
   - Chen, Junliang

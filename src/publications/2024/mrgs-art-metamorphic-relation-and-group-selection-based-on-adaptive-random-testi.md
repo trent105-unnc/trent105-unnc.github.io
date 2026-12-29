@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "MRGS‐ART: Metamorphic Relation and Group Selection Based on Adaptive Random
-Testing"
+title: "MRGS‐ART: Metamorphic Relation and Group Selection Based on Adaptive Random Testing"
 authors:
   - Ying, Zhihao
   - Towey, Dave

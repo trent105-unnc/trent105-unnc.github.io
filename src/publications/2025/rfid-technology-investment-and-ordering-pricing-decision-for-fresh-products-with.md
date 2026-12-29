@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: RFID technology investment and ordering-pricing decision for fresh products with
-inventory misplacement and deterioration
+title: RFID technology investment and ordering-pricing decision for fresh products with inventory misplacement and deterioration
 authors:
   - Li, Guiping
   - Zhong, Ziyi

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Students as co-producers in a multidisciplinary software engineering project:
-addressing cultural distance and cross-cohort handover"
+title: "Students as co-producers in a multidisciplinary software engineering project: addressing cultural distance and cross-cohort handover"
 authors:
   - Foster, David
   - Gilardi, Filippo

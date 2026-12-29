@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: The power of synthetic biology for bioproduction, remediation and pollution
-control
+title: The power of synthetic biology for bioproduction, remediation and pollution control
 authors:
   - Lorenzo, Vı́ctor de
   - Prather, Kristala L. J.

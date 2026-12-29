@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Test case prioritization for object-oriented software: An adaptive random
-sequence approach based on clustering"
+title: "Test case prioritization for object-oriented software: An adaptive random sequence approach based on clustering"
 authors:
   - Chen, Jinfu
   - Zhu, Lili

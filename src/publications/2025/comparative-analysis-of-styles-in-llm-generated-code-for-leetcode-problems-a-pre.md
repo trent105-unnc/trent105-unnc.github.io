@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Comparative Analysis of Styles in LLM-Generated Code for LeetCode Problems: A
-Preliminary Study"
+title: "Comparative Analysis of Styles in LLM-Generated Code for LeetCode Problems: A Preliminary Study"
 authors:
   - Zhang, Yifan
   - Chen, Tsong Yueh

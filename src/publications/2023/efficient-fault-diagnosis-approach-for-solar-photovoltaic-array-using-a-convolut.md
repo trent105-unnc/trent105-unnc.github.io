@@ -1,8 +1,6 @@
 ---
 _hidden: false
-title: Efficient fault diagnosis approach for solar photovoltaic array using a
-convolutional neural network in combination of generative adversarial network
-under small dataset
+title: Efficient fault diagnosis approach for solar photovoltaic array using a convolutional neural network in combination of generative adversarial network under small dataset
 authors:
   - Lu, Xiaoyang
   - Lin, Yaohai

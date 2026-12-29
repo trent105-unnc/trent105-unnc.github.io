@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "ESACO: Fast E-Graph Extraction via Orchestrated Simulated Annealing-Based Local
-Search and Ant Colony Optimization-Based Global Search"
+title: "ESACO: Fast E-Graph Extraction via Orchestrated Simulated Annealing-Based Local Search and Ant Colony Optimization-Based Global Search"
 authors:
   - Li, Rui
   - Li, Lin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Enabling Effective Metamorphic- Relation Generation by Novice Testers: A Pilot
-Study"
+title: "Enabling Effective Metamorphic- Relation Generation by Novice Testers: A Pilot Study"
 authors:
   - Zhang, Yifan
   - Towey, Dave

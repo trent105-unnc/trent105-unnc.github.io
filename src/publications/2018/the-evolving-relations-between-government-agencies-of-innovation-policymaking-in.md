@@ -1,8 +1,6 @@
 ---
 _hidden: false
-title: "The evolving relations between government agencies of innovation policymaking
-in emerging economies: A policy network approach and its application to the
-Chinese case"
+title: "The evolving relations between government agencies of innovation policymaking in emerging economies: A policy network approach and its application to the Chinese case"
 authors:
   - Sun, Yutao
   - Cao, Cong

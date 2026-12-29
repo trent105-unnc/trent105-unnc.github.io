@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Scenario-Customizable and Visual-Rendering Simulator for On-Vehicle Vibration
-Energy Harvesting
+title: A Scenario-Customizable and Visual-Rendering Simulator for On-Vehicle Vibration Energy Harvesting
 authors:
   - Guo, Fangcheng
   - Li, Jingjin

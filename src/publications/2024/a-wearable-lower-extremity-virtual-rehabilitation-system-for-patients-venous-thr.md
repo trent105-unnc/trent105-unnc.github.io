@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Wearable Lower Extremity Virtual Rehabilitation System for Patients' Venous
-Thromboembolism Prophylaxis
+title: A Wearable Lower Extremity Virtual Rehabilitation System for Patients' Venous Thromboembolism Prophylaxis
 authors:
   - Wang, Yongfu
   - Lee, Boon Giin

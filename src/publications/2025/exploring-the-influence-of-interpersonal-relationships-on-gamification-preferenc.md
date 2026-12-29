@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Exploring the Influence of Interpersonal Relationships on Gamification
-Preferences in Collaborative IVR Environments
+title: Exploring the Influence of Interpersonal Relationships on Gamification Preferences in Collaborative IVR Environments
 authors:
   - Ke, Sulun
   - Zheng, Lijie

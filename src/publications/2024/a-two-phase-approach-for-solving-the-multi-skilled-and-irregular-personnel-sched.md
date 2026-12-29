@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Two-Phase Approach for Solving the Multi-Skilled and Irregular Personnel
-scheduling Problem
+title: A Two-Phase Approach for Solving the Multi-Skilled and Irregular Personnel scheduling Problem
 authors:
   - Xue, Ning
   - Bai, Ruibin
@@ -18,11 +17,12 @@ year: 2024
 doi: https://doi.org/10.21203/rs.3.rs-4449906/v1
 openalex_id: W4399331293
 venue: Research Square
-abstract_screenshot: 
+abstract_screenshot: a-two-phase-approach-for-solving-the-multi-skilled-and-irregular-personnel-sched.png
 keywords:
   - Computer science
   - Scheduling (production processes)
   - Mathematical optimization
   - Operations research
   - Mathematics
+
 ---

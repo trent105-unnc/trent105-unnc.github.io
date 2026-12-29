@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A combinatorial algorithm for the cardinality constrained portfolio optimization
-problem
+title: A combinatorial algorithm for the cardinality constrained portfolio optimization problem
 authors:
   - Cui, Tianxiang
   - Cheng, Shi

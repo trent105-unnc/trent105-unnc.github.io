@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "FODM: A Framework for Accurate Online Delay Measurement Supporting All Timing
-Paths in FPGA"
+title: "FODM: A Framework for Accurate Online Delay Measurement Supporting All Timing Paths in FPGA"
 authors:
   - Jiang, Weixiong
   - Yu, Heng

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Mitigating Population Drift Using Time-Dependent Weighted Loss Functions in
-Neural Networks
+title: Mitigating Population Drift Using Time-Dependent Weighted Loss Functions in Neural Networks
 authors:
   - Goh, C
   - Bellotti, Anthony

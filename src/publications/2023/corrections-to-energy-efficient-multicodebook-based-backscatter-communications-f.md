@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Corrections to “Energy-Efficient Multicodebook-Based Backscatter Communications
-for Wireless-Powered Networks” [Sep 15 2022 18153-18163]
+title: Corrections to “Energy-Efficient Multicodebook-Based Backscatter Communications for Wireless-Powered Networks” [Sep 15 2022 18153-18163]
 authors:
   - Zhang, Yufan
   - Liu, Xiaoying
@@ -18,7 +17,7 @@ year: 2023
 doi: https://doi.org/10.1109/jiot.2022.3233167
 openalex_id: W4319300077
 venue: IEEE Internet of Things Journal
-abstract_screenshot: 
+abstract_screenshot: corrections-to-energy-efficient-multicodebook-based-backscatter-communications-f.png
 keywords:
   - Backscatter (email)
   - Computer science
@@ -34,6 +33,7 @@ keywords:
   - Engineering physics
   - Physics
   - Engineering
+
 ---
 
 The detail of the function PEO(.) in Section IV-B for this article was not available at the time of publication. It appears in Section IV-B as follows.

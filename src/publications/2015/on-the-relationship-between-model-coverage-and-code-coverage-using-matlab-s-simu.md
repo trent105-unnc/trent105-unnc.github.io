@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: On the Relationship between Model Coverage and Code Coverage Using MATLAB's
-Simulink
+title: On the Relationship between Model Coverage and Code Coverage Using MATLAB's Simulink
 authors:
   - Dong, Yunwei
   - Li, Zhe

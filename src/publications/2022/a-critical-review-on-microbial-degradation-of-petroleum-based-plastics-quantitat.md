@@ -1,8 +1,6 @@
 ---
 _hidden: false
-title: "A critical review on microbial degradation of petroleum-based plastics:
-quantitatively effects of chemical addition in cultivation media on
-biodegradation efficiency"
+title: "A critical review on microbial degradation of petroleum-based plastics: quantitatively effects of chemical addition in cultivation media on biodegradation efficiency"
 authors:
   - Sun, Yong
   - Hu, Jing

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "MambaVesselNet: A Hybrid CNN-Mamba Architecture for 3D Cerebrovascular
-Segmentation"
+title: "MambaVesselNet: A Hybrid CNN-Mamba Architecture for 3D Cerebrovascular Segmentation"
 authors:
   - Chen, Yanming
   - Liu, Ziyu

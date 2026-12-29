@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Deep Q-learning with feature extraction and prioritized experience replay for
-edge node overload in edge computing
+title: Deep Q-learning with feature extraction and prioritized experience replay for edge node overload in edge computing
 authors:
   - Nkenyereye, Lionel
   - Lee, Boon Giin

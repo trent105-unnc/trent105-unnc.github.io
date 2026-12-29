@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Modeling urban road risky driving behaviors in China with multi-agent
-microscopic traffic simulation
+title: Modeling urban road risky driving behaviors in China with multi-agent microscopic traffic simulation
 authors:
   - Li, Xia
   - Bai, Ruibin

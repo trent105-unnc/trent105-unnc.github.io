@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "TDCGait: A Temporal-Doppler-Concept Tri-branch Framework for Radar Gait
-Recognition"
+title: "TDCGait: A Temporal-Doppler-Concept Tri-branch Framework for Radar Gait Recognition"
 authors:
   - He, Zhongkun
   - He, Wentao

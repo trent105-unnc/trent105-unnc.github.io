@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: Discrete-time Survival Models with Neural Networks for Age-Period-Cohort
-Analysis of Credit Risk
+title: Discrete-time Survival Models with Neural Networks for Age-Period-Cohort Analysis of Credit Risk
 authors:
   - Wang, Hao
   - Bellotti, Anthony Graham

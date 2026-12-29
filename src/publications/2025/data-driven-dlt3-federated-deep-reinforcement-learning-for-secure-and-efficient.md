@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Data-Driven DLT3 Federated Deep Reinforcement Learning for Secure and Efficient
-Autonomous Driving
+title: Data-Driven DLT3 Federated Deep Reinforcement Learning for Secure and Efficient Autonomous Driving
 authors:
   - Fei, Rong
   - Li, Qianxi

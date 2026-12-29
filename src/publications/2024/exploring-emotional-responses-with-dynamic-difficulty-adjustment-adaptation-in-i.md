@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Exploring Emotional Responses with Dynamic Difficulty Adjustment Adaptation in
-Immersive Virtual Reality Exergaming
+title: Exploring Emotional Responses with Dynamic Difficulty Adjustment Adaptation in Immersive Virtual Reality Exergaming
 authors:
   - Han, Renzhi
   - Lee, Boon Giin

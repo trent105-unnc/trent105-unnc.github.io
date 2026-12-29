@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Stronger and more just? Recent reforms of China’s intellectual property rights
-system and their implications
+title: Stronger and more just? Recent reforms of China’s intellectual property rights system and their implications
 authors:
   - Huang, Can
   - Cao, Cong

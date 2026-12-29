@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Optimizing Interface and Interaction Design for Non-immersive VR Firefighting
-Games: A User Experience Approach"
+title: "Optimizing Interface and Interaction Design for Non-immersive VR Firefighting Games: A User Experience Approach"
 authors:
   - Sun, Linjing
   - Lee, Boon Giin

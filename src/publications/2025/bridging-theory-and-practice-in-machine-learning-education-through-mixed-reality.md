@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Bridging Theory and Practice in Machine Learning Education Through Mixed Reality
-Gamification
+title: Bridging Theory and Practice in Machine Learning Education Through Mixed Reality Gamification
 authors:
   - Zhang, Gege
   - Lee, Boon Giin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "IoT-FAR: A multi-sensor fusion approach for IoT-based firefighting activity
-recognition"
+title: "IoT-FAR: A multi-sensor fusion approach for IoT-based firefighting activity recognition"
 authors:
   - Chai, Xiaoqing
   - Lee, Boon Giin

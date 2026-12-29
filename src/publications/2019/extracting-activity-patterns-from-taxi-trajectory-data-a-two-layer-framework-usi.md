@@ -1,8 +1,6 @@
 ---
 _hidden: false
-title: "Extracting activity patterns from taxi trajectory data: a two-layer framework
-using spatio-temporal clustering, Bayesian probability and Monte Carlo
-simulation"
+title: "Extracting activity patterns from taxi trajectory data: a two-layer framework using spatio-temporal clustering, Bayesian probability and Monte Carlo simulation"
 authors:
   - Gong, Shuhui
   - Cartlidge, John

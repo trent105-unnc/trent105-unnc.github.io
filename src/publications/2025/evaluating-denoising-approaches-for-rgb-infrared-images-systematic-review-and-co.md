@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Evaluating Denoising Approaches for RGB-Infrared Images: Systematic Review and
-Comparative Analysis of Traditional Methods and Performance Metrics"
+title: "Evaluating Denoising Approaches for RGB-Infrared Images: Systematic Review and Comparative Analysis of Traditional Methods and Performance Metrics"
 authors:
   - Yu, Yuan
   - Lee, Boon Giin

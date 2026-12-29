@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A cascaded retrieval-while-reasoning multi-document comprehension framework with
-incremental attention for medical question answering
+title: A cascaded retrieval-while-reasoning multi-document comprehension framework with incremental attention for medical question answering
 authors:
   - Liu, Jiandong
   - Ren, Jianfeng

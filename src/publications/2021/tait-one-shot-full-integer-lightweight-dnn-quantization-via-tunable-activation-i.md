@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "TAIT: One-Shot Full-Integer Lightweight DNN Quantization via Tunable Activation
-Imbalance Transfer"
+title: "TAIT: One-Shot Full-Integer Lightweight DNN Quantization via Tunable Activation Imbalance Transfer"
 authors:
   - Jiang, Weixiong
   - Yu, Heng

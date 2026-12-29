@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Determinants of Loan Funding Success and Default for a Chinese Microfinance
-Portfolio
+title: Determinants of Loan Funding Success and Default for a Chinese Microfinance Portfolio
 authors:
   - Goh, Chang Chuan
   - Li, Wanning

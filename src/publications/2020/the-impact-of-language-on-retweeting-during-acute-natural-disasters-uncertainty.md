@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The impact of language on retweeting during acute natural disasters:
-uncertainty reduction and language expectancy perspectives"
+title: "The impact of language on retweeting during acute natural disasters: uncertainty reduction and language expectancy perspectives"
 authors:
   - Lee, Chang Heon
   - Yu, Heng

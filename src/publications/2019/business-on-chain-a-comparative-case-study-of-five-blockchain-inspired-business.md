@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Business on Chain: A Comparative Case Study of Five Blockchain-Inspired
-Business Models"
+title: "Business on Chain: A Comparative Case Study of Five Blockchain-Inspired Business Models"
 authors:
   - Chong, Alain Yee‐Loong
   - Lim, Eric T.K.

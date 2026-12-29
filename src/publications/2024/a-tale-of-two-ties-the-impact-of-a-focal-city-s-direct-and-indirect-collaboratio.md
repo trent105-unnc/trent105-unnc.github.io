@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "A tale of two ties: the impact of a focal city’s direct and indirect
-collaboration networks on regional innovation"
+title: "A tale of two ties: the impact of a focal city’s direct and indirect collaboration networks on regional innovation"
 authors:
   - YANG, Qinjie
   - Zhu, Zhijing

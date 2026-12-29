@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A hybrid combinatorial approach to a two-stage stochastic portfolio optimization
-model with uncertain asset prices
+title: A hybrid combinatorial approach to a two-stage stochastic portfolio optimization model with uncertain asset prices
 authors:
   - Cui, Tianxiang
   - Bai, Ruibin

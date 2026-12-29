@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Ribonucleic-Acid protein interaction prediction based on deep learning: A
-comprehensive survey"
+title: "Ribonucleic-Acid protein interaction prediction based on deep learning: A comprehensive survey"
 authors:
   - Li, Danyu
   - Huang, Rubing

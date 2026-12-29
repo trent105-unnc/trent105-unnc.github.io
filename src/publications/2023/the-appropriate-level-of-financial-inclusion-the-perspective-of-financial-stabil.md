@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The appropriate level of financial inclusion: The perspective of financial
-stability"
+title: "The appropriate level of financial inclusion: The perspective of financial stability"
 authors:
   - Hua, Xiuping
   - bi, jianda

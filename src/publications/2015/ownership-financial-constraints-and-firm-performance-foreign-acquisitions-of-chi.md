@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Ownership, Financial Constraints and Firm Performance: Foreign Acquisitions of
-Chinese Firms"
+title: "Ownership, Financial Constraints and Firm Performance: Foreign Acquisitions of Chinese Firms"
 authors:
   - Chen, Yuhuilin
   - Hua, Xiuping

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Regional patterns and drivers of green, digital and twin technological
-diversification in China
+title: Regional patterns and drivers of green, digital and twin technological diversification in China
 authors:
   - Yu, Xiaodan
   - Li, Hui

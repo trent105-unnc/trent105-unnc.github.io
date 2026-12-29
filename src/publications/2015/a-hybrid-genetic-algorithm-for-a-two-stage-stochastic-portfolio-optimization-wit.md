@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A hybrid genetic algorithm for a two-stage stochastic portfolio optimization
-with uncertain asset prices
+title: A hybrid genetic algorithm for a two-stage stochastic portfolio optimization with uncertain asset prices
 authors:
   - Cui, Tianxiang
   - Bai, Ruibin

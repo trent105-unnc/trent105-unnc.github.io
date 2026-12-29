@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Students as Partners in a Multi-Media Note-Taking App Development: Best
-Practices"
+title: "Students as Partners in a Multi-Media Note-Taking App Development: Best Practices"
 authors:
   - Towey, Dave
   - Foster, David A.

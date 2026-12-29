@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Freight Vehicle Travel Time Prediction Using Sparse Gaussian Processes
-Regression with Trajectory Data
+title: Freight Vehicle Travel Time Prediction Using Sparse Gaussian Processes Regression with Trajectory Data
 authors:
   - Li, Xia
   - Bai, Ruibin

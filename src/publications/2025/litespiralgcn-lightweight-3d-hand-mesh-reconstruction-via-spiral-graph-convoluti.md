@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "LiteSpiralGCN: Lightweight 3D hand mesh reconstruction via spiral graph
-convolution"
+title: "LiteSpiralGCN: Lightweight 3D hand mesh reconstruction via spiral graph convolution"
 authors:
   - Wang, Y.P.
   - Li, Minqi

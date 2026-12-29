@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Preparation of Catalyst from Phosphorous Rock Using an Improved Wet Process for
-Transesterification Reaction
+title: Preparation of Catalyst from Phosphorous Rock Using an Improved Wet Process for Transesterification Reaction
 authors:
   - Wang, Yunshan
   - Tang, Mingzhu

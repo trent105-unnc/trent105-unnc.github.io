@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "MDNet: Multimodal Cooperative Perception via Spatial Alignment of Modal
-Decision-Making"
+title: "MDNet: Multimodal Cooperative Perception via Spatial Alignment of Modal Decision-Making"
 authors:
   - He, Junyang
   - Deng, Xiaoheng

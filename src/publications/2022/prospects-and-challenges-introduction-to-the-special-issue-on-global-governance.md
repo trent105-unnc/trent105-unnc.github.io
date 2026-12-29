@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Prospects and challenges: Introduction to the special issue on “Global
-governance of emerging technologies”"
+title: "Prospects and challenges: Introduction to the special issue on “Global governance of emerging technologies”"
 authors:
   - Tang, Li
   - Cao, Cong

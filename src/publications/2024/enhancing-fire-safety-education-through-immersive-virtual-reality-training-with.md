@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Enhancing Fire Safety Education Through Immersive Virtual Reality Training with
-Serious Gaming and Haptic Feedback
+title: Enhancing Fire Safety Education Through Immersive Virtual Reality Training with Serious Gaming and Haptic Feedback
 authors:
   - Sun, Linjing
   - Lee, Boon Giin

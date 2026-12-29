@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Discrete-Time Survival Models with Neural Networks for Age–Period–Cohort
-Analysis of Credit Risk
+title: Discrete-Time Survival Models with Neural Networks for Age–Period–Cohort Analysis of Credit Risk
 authors:
   - Wang, Hao
   - Bellotti, Anthony
@@ -16,7 +15,7 @@ year: 2024
 doi: https://doi.org/10.3390/risks12020031
 openalex_id: W4391542532
 venue: Risks
-abstract_screenshot: 
+abstract_screenshot: discrete-time-survival-models-with-neural-networks-for-age-period-cohort-analysi.png
 keywords:
   - Period (music)
   - Artificial neural network
@@ -32,6 +31,7 @@ keywords:
   - Statistics
   - Artificial intelligence
   - Mathematics
+
 ---
 
 Survival models have become popular for credit risk estimation. Most current credit risk survival models use an underlying linear model. This is beneficial in terms of interpretability but is restrictive for real-life applications since it cannot discover hidden nonlinearities and interactions within the data. This study uses discrete-time survival models with embedded neural networks as estimators of time to default. This provides flexibility to express nonlinearities and interactions between variables and hence allows for models with better overall model fit. Additionally, the neural networks are used to estimate age–period–cohort (APC) models so that default risk can be decomposed into time components for loan age (maturity), origination (vintage), and environment (e.g., economic, operational, and social effects). These can be built as general models or as local APC models for specific customer segments. The local APC models reveal special conditions for different customer groups. The corresponding APC identification problem is solved by a combination of regularization and fitting the decomposed environment time risk component to macroeconomic data since the environmental risk is expected to have a strong relationship with macroeconomic conditions. Our approach is shown to be effective when tested on a large publicly available US mortgage dataset. This novel framework can be adapted by practitioners in the financial industry to improve modeling, estimation, and assessment of credit risk.

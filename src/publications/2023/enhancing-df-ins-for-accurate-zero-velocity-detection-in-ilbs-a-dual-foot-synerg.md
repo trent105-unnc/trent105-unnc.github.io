@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Enhancing DF-INS for Accurate Zero-Velocity Detection in ILBS: A Dual Foot
-Synergistic Method"
+title: "Enhancing DF-INS for Accurate Zero-Velocity Detection in ILBS: A Dual Foot Synergistic Method"
 authors:
   - Wu, Renjie
   - Lee, Boon Giin

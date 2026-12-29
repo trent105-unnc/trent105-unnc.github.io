@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "One-Domain-One-Input: Adaptive Random Testing by Orthogonal Recursive Bisection
-With Restriction"
+title: "One-Domain-One-Input: Adaptive Random Testing by Orthogonal Recursive Bisection With Restriction"
 authors:
   - Ackah-Arthur, Hilary
   - Chen, Jinfu

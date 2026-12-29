@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Exploring the Fusion of Mixed Reality and Digital Game-Based Learning: The Case
-of Puzzle Box Games for Education"
+title: "Exploring the Fusion of Mixed Reality and Digital Game-Based Learning: The Case of Puzzle Box Games for Education"
 authors:
   - Lee, Boon Giin
   - Tang, Huimin

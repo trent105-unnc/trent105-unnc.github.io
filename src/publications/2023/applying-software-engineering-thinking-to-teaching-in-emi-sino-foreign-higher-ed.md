@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Applying Software-Engineering Thinking to Teaching in EMI Sino-Foreign Higher
-Education
+title: Applying Software-Engineering Thinking to Teaching in EMI Sino-Foreign Higher Education
 authors:
   - Pike, Matthew
   - Lee, Boon Giin

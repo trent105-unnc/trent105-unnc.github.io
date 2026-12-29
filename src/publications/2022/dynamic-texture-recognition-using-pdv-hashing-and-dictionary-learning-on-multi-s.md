@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Dynamic Texture Recognition Using PDV Hashing and Dictionary Learning on
-Multi-Scale Volume Local Binary Pattern
+title: Dynamic Texture Recognition Using PDV Hashing and Dictionary Learning on Multi-Scale Volume Local Binary Pattern
 authors:
   - Ding, Ruxin
   - Ren, Jianfeng
@@ -15,8 +14,7 @@ authors_orcid:
 year: 2022
 doi: https://doi.org/10.1109/icassp43922.2022.9747106
 openalex_id: W3216518016
-venue: ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal
-Processing (ICASSP)
+venue: ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
 abstract_screenshot: 
 keywords:
   - Pattern recognition (psychology)

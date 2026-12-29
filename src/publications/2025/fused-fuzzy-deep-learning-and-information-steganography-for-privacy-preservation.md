@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Fused Fuzzy Deep Learning and Information Steganography for Privacy Preservation
-in Medical Consumer Electronics
+title: Fused Fuzzy Deep Learning and Information Steganography for Privacy Preservation in Medical Consumer Electronics
 authors:
   - Chen, Jingxue
   - Zhao, Pengbiao

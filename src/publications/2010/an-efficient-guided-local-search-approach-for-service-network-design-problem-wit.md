@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: An efficient guided local search approach for service network design problem
-with asset balancing
+title: An efficient guided local search approach for service network design problem with asset balancing
 authors:
   - Bai, Ruibin
   - Kendall, Graham

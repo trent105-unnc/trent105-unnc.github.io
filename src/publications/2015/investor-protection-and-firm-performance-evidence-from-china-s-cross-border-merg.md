@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Investor Protection and Firm Performance: Evidence from China's Cross-Border
-Mergers and Acquisitions"
+title: "Investor Protection and Firm Performance: Evidence from China's Cross-Border Mergers and Acquisitions"
 authors:
   - Hua, Xiuping
 authors_orcid:

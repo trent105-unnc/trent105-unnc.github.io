@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Predicting loss given default of unsecured consumer loans with time-varying
-survival scores
+title: Predicting loss given default of unsecured consumer loans with time-varying survival scores
 authors:
   - Li, Aimin
   - Li, Zhiyong

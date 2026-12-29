@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Search with evolutionary ruin and stochastic rebuild: A theoretic framework and
-a case study on exam timetabling"
+title: "Search with evolutionary ruin and stochastic rebuild: A theoretic framework and a case study on exam timetabling"
 authors:
   - Li, Jingpeng
   - Bai, Ruibin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Emerging market multinationals’ pursuit of strategic assets through cross-border
-acquisitions
+title: Emerging market multinationals’ pursuit of strategic assets through cross-border acquisitions
 authors:
   - Chen, Yuhuilin
   - Gunessee, Saileshsingh

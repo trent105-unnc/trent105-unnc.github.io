@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A rapid total-body PET imaging approach for pediatric patients using
-non-attenuation-corrected PET scans
+title: A rapid total-body PET imaging approach for pediatric patients using non-attenuation-corrected PET scans
 authors:
   - Hu, Jingxi
   - Huang, Y

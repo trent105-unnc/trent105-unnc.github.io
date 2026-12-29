@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Automatic dual‐modality breast tumor segmentation in PET/CT images using
-CT‐guided transformer
+title: Automatic dual‐modality breast tumor segmentation in PET/CT images using CT‐guided transformer
 authors:
   - Zheng, Huizhong
   - Shao, Dan

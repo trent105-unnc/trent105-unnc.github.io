@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Evolutionary-Inspired Strategy for Particle Distribution Optimization in
-Auxiliary Particle Filtering Algorithm Based Indoor Positioning
+title: Evolutionary-Inspired Strategy for Particle Distribution Optimization in Auxiliary Particle Filtering Algorithm Based Indoor Positioning
 authors:
   - Zhou, Ning
   - Lau, Lawrence

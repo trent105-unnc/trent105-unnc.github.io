@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Global Corporate Social Responsibility Standards Meet Local Culture: Evidence
-from MNC Subsidiaries in Confucian China"
+title: "Global Corporate Social Responsibility Standards Meet Local Culture: Evidence from MNC Subsidiaries in Confucian China"
 authors:
   - Jian-liang, LI
   - Cao, Cong

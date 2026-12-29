@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Evolution-Assisted Deep Reinforcement Learning for Fast Charging Station
-Coordinated Operation
+title: Evolution-Assisted Deep Reinforcement Learning for Fast Charging Station Coordinated Operation
 authors:
   - Yang, Xiaoying
   - Gu, Yujing

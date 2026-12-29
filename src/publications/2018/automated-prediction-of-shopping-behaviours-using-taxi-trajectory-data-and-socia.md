@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Automated prediction of shopping behaviours using taxi trajectory data and
-social media reviews
+title: Automated prediction of shopping behaviours using taxi trajectory data and social media reviews
 authors:
   - Gong, Shuhui
   - Cartlidge, John

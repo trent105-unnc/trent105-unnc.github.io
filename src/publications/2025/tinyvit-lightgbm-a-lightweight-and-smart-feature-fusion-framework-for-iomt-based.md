@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "TinyVit-LightGBM: A lightweight and smart feature fusion framework for
-IoMT-based cancer diagnosis"
+title: "TinyVit-LightGBM: A lightweight and smart feature fusion framework for IoMT-based cancer diagnosis"
 authors:
   - Wang, Hongwei
   - Dai, Xu

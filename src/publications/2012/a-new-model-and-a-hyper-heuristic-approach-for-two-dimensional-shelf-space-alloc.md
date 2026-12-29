@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A new model and a hyper-heuristic approach for two-dimensional shelf space
-allocation
+title: A new model and a hyper-heuristic approach for two-dimensional shelf space allocation
 authors:
   - Bai, Ruibin
   - Woensel, Tom Van

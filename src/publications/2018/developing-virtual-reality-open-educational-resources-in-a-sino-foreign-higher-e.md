@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Developing Virtual Reality Open Educational Resources in a Sino-Foreign Higher
-Education Institution: Challenges and Strategies"
+title: "Developing Virtual Reality Open Educational Resources in a Sino-Foreign Higher Education Institution: Challenges and Strategies"
 authors:
   - Towey, Dave
   - Walker, James

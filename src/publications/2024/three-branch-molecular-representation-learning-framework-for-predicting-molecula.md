@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Three-Branch Molecular Representation Learning Framework for Predicting
-Molecular Properties in Drug Discovery
+title: Three-Branch Molecular Representation Learning Framework for Predicting Molecular Properties in Drug Discovery
 authors:
   - Liu, Yu
   - Duo, Lihui

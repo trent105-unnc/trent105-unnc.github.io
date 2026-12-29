@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Generalizable CT-free PET attenuation and scatter correction via few-shot cross
-domain adaptation
+title: Generalizable CT-free PET attenuation and scatter correction via few-shot cross domain adaptation
 authors:
   - Wang, Hanzhong
   - Wen, Meiyuan

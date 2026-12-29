@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Dynamic Transfer Learning Switching Approach Using Resource Benchmark in Edge
-Intelligence
+title: Dynamic Transfer Learning Switching Approach Using Resource Benchmark in Edge Intelligence
 authors:
   - Nkenyereye, Lionel
   - Rajkumar, Chellakannu

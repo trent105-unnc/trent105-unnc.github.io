@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Hybridising heuristics within an estimation distribution algorithm for
-examination timetabling
+title: Hybridising heuristics within an estimation distribution algorithm for examination timetabling
 authors:
   - Qu, Rong
   - Pham, Nam Ngoc

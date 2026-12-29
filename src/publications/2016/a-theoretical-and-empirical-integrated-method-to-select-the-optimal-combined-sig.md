@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Theoretical and Empirical Integrated Method to Select the Optimal Combined
-Signals for Geometry-Free and Geometry-Based Three-Carrier Ambiguity Resolution
+title: A Theoretical and Empirical Integrated Method to Select the Optimal Combined Signals for Geometry-Free and Geometry-Based Three-Carrier Ambiguity Resolution
 authors:
   - Zhao, Dongsheng
   - Roberts, Gethin Wyn
@@ -18,7 +17,7 @@ year: 2016
 doi: https://doi.org/10.3390/s16111929
 openalex_id: W2555432335
 venue: Sensors
-abstract_screenshot: 
+abstract_screenshot: a-theoretical-and-empirical-integrated-method-to-select-the-optimal-combined-sig.png
 keywords:
   - Ambiguity resolution
   - Ambiguity
@@ -33,6 +32,7 @@ keywords:
   - Mathematics
   - Artificial intelligence
   - Telecommunications
+
 ---
 
 Twelve GPS Block IIF satellites, out of the current constellation, can transmit on three-frequency signals (L1, L2, L5). Taking advantages of these signals, Three-Carrier Ambiguity Resolution (TCAR) is expected to bring much benefit for ambiguity resolution. One of the research areas is to find the optimal combined signals for a better ambiguity resolution in geometry-free (GF) and geometry-based (GB) mode. However, the existing researches select the signals through either pure theoretical analysis or testing with simulated data, which might be biased as the real observation condition could be different from theoretical prediction or simulation. In this paper, we propose a theoretical and empirical integrated method, which first selects the possible optimal combined signals in theory and then refines these signals with real triple-frequency GPS data, observed at eleven baselines of different lengths. An interpolation technique is also adopted in order to show changes of the AR performance with the increase in baseline length. The results show that the AR success rate can be improved by 3% in GF mode and 8% in GB mode at certain intervals of the baseline length. Therefore, the TCAR can perform better by adopting the combined signals proposed in this paper when the baseline meets the length condition.

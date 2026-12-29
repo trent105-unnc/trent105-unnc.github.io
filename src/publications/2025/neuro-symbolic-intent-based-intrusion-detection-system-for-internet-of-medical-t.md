@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Neuro-Symbolic Intent-Based Intrusion Detection System for Internet of Medical
-Things
+title: Neuro-Symbolic Intent-Based Intrusion Detection System for Internet of Medical Things
 authors:
   - Sun, Yiya
   - Khan, Fazlullah

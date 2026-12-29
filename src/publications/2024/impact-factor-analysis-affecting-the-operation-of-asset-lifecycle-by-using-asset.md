@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Impact factor analysis affecting the operation of asset lifecycle by using asset
-information modeling and blockchain technology
+title: Impact factor analysis affecting the operation of asset lifecycle by using asset information modeling and blockchain technology
 authors:
   - Raslan, Azzam
   - Cheshmehzangi, Ali

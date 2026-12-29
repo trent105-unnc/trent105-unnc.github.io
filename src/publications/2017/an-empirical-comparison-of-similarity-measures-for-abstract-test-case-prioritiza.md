@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: An Empirical Comparison of Similarity Measures for Abstract Test Case
-Prioritization
+title: An Empirical Comparison of Similarity Measures for Abstract Test Case Prioritization
 authors:
   - Huang, Rubing
   - Zhou, Yunan

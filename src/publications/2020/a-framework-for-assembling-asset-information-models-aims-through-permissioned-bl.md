@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Framework for Assembling Asset Information Models (AIMs) through Permissioned
-Blockchain
+title: A Framework for Assembling Asset Information Models (AIMs) through Permissioned Blockchain
 authors:
   - Raslan, Azzam
   - Kapogiannis, Georgios

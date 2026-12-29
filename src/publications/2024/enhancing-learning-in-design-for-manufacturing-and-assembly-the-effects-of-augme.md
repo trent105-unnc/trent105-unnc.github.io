@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Enhancing learning in design for manufacturing and assembly: the effects of
-augmented reality and game-based learning on student’s intrinsic motivation"
+title: "Enhancing learning in design for manufacturing and assembly: the effects of augmented reality and game-based learning on student’s intrinsic motivation"
 authors:
   - Gill, Amarpreet
   - Irwin, Derek

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Exploring Collaborative Immersive Virtual Reality Serious Games for Enhancing
-Learning Motivation in Physics Education
+title: Exploring Collaborative Immersive Virtual Reality Serious Games for Enhancing Learning Motivation in Physics Education
 authors:
   - Sun, Linjing
   - Lee, Boon Giin

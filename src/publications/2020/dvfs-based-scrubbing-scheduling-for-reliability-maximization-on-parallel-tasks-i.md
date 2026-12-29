@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: DVFS-Based Scrubbing Scheduling for Reliability Maximization on Parallel Tasks
-in SRAM-based FPGAs
+title: DVFS-Based Scrubbing Scheduling for Reliability Maximization on Parallel Tasks in SRAM-based FPGAs
 authors:
   - Li, Rui
   - Yu, Heng

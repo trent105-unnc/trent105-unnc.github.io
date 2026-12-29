@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Hierarchical Perceptual and Predictive Analogy-Inference Network for Abstract
-Visual Reasoning
+title: Hierarchical Perceptual and Predictive Analogy-Inference Network for Abstract Visual Reasoning
 authors:
   - He, Wentao
   - Ren, Jianfeng

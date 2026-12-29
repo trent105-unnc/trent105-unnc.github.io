@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Simulation Hyper-Heuristic Method for Multi-Floor AGV Delivery Services in
-Hospitals
+title: A Simulation Hyper-Heuristic Method for Multi-Floor AGV Delivery Services in Hospitals
 authors:
   - Yuan, Haocheng
   - Chen, Xinan

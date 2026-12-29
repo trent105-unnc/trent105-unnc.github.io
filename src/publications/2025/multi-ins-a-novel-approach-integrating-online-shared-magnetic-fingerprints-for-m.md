@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Multi-Ins: A Novel Approach Integrating Online Shared Magnetic Fingerprints for
-Multi-Person Inertial Navigation System"
+title: "Multi-Ins: A Novel Approach Integrating Online Shared Magnetic Fingerprints for Multi-Person Inertial Navigation System"
 authors:
   - Wu, Renjie
   - Lee, Boon Giin

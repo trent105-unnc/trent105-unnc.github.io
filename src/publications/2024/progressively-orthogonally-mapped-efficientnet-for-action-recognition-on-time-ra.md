@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Progressively-orthogonally-mapped EfficientNet for action recognition on
-time-range-Doppler signature
+title: Progressively-orthogonally-mapped EfficientNet for action recognition on time-range-Doppler signature
 authors:
   - Yao, Chenglin
   - Ren, Jianfeng

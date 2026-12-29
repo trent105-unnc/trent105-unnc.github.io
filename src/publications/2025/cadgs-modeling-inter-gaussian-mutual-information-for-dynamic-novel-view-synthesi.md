@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "CaDGS: Modeling Inter-Gaussian Mutual Information for Dynamic Novel View
-Synthesis"
+title: "CaDGS: Modeling Inter-Gaussian Mutual Information for Dynamic Novel View Synthesis"
 authors:
   - Zhao, Yunlong
   - Deng, Xiaoheng

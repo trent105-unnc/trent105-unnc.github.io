@@ -15,7 +15,7 @@ year: 2022
 doi: https://doi.org/10.1109/compsac54236.2022.00008
 openalex_id: W4298848849
 venue: 2022 IEEE 46th Annual Computers, Software, and Applications Conference (COMPSAC)
-abstract_screenshot: 
+abstract_screenshot: ieee-compsac-2022-co-located-workshops-summary.png
 keywords:
   - Event (particle physics)
   - Focus (optics)
@@ -23,6 +23,7 @@ keywords:
   - Library science
   - Engineering
   - Physics
+
 ---
 
 IEEE COMPSAC Workshops series is an established research event that complements the main focus of the IEEE COMPSAC conference, by focusing on specific topics that gain momentum in the research community. This paper introduces the overview of the IEEE COMPSAC 2022 co-located workshops, and discusses some open research issues that have emerged from the different workshops' topics and selected contributions.

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Decision-making in cold chain logistics using data analytics: a literature
-review"
+title: "Decision-making in cold chain logistics using data analytics: a literature review"
 authors:
   - Chaudhuri, Atanu
   - Dukovska‐Popovska, Iskra

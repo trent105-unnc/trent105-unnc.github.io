@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "De<sup>2</sup>r: Unifying DVFS and Early-Exit for Embedded AI Inference via
-Reinforcement Learning"
+title: "De<sup>2</sup>r: Unifying DVFS and Early-Exit for Embedded AI Inference via Reinforcement Learning"
 authors:
   - He, Yuting
   - Li, Jingjin

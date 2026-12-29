@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Virtual educational environments: an investigation into interactive immersive
-learning in higher education"
+title: "Virtual educational environments: an investigation into interactive immersive learning in higher education"
 authors:
   - Gill, Amarpreet
   - Irwin, Derek

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "DynaView: Bridging Offline Learning and Online Adaptation for UAV Viewpoint
-Planning"
+title: "DynaView: Bridging Offline Learning and Online Adaptation for UAV Viewpoint Planning"
 authors:
   - Huang, Jing
   - Qin, Jiale

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Scheduling Heuristic Learning via Genetic Programming for Dynamic Flexible Job
-Shop Scheduling with Heterogeneous Batch Arrivals
+title: Scheduling Heuristic Learning via Genetic Programming for Dynamic Flexible Job Shop Scheduling with Heterogeneous Batch Arrivals
 authors:
   - Zhu, Luyao
   - Zhang, Fangfang

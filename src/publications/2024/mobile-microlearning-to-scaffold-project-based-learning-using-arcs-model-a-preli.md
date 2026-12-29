@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Mobile Microlearning to Scaffold Project-Based Learning Using ARCS Model: A
-Preliminary Study"
+title: "Mobile Microlearning to Scaffold Project-Based Learning Using ARCS Model: A Preliminary Study"
 authors:
   - Gill, Amarpreet
   - Irwin, Derek

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: On the Selection of Strength for Fixed-Strength Interaction Coverage Based
-Prioritization
+title: On the Selection of Strength for Fixed-Strength Interaction Coverage Based Prioritization
 authors:
   - Huang, Rubing
   - Zong, Weiwen

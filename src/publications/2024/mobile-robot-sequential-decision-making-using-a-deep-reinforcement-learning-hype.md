@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Mobile robot sequential decision making using a deep reinforcement learning
-hyper-heuristic approach
+title: Mobile robot sequential decision making using a deep reinforcement learning hyper-heuristic approach
 authors:
   - Cui, Tianxiang
   - Yang, Xiaoying

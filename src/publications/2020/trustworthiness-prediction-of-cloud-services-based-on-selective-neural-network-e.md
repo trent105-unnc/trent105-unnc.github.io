@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Trustworthiness prediction of cloud services based on selective neural network
-ensemble learning
+title: Trustworthiness prediction of cloud services based on selective neural network ensemble learning
 authors:
   - Mao, Chengying
   - Lin, Rongru

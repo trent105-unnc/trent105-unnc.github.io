@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Similarity Metric for the Inputs of OO Programs and Its Application in
-Adaptive Random Testing
+title: A Similarity Metric for the Inputs of OO Programs and Its Application in Adaptive Random Testing
 authors:
   - Chen, Jinfu
   - Kuo, Fei‐Ching

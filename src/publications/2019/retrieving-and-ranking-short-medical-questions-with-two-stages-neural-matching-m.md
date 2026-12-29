@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: Retrieving and ranking short medical questions with two stages neural matching
-model
+title: Retrieving and ranking short medical questions with two stages neural matching model
 authors:
   - Li, Xiang
   - Fu, Xinyu

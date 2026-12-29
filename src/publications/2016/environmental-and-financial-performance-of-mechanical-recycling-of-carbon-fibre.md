@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Environmental and financial performance of mechanical recycling of carbon fibre
-reinforced polymers and comparison with conventional disposal routes
+title: Environmental and financial performance of mechanical recycling of carbon fibre reinforced polymers and comparison with conventional disposal routes
 authors:
   - Li, Xiang
   - Bai, Ruibin

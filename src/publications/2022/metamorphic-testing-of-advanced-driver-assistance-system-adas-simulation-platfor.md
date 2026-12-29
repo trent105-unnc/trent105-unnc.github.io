@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Metamorphic testing of Advanced Driver-Assistance System (ADAS) simulation
-platforms: Lane Keeping Assist System (LKAS) case studies"
+title: "Metamorphic testing of Advanced Driver-Assistance System (ADAS) simulation platforms: Lane Keeping Assist System (LKAS) case studies"
 authors:
   - Iqbal, Muhammad
   - Han, Jia Cheng

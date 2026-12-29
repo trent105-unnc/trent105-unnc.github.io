@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Open educational resource (OER) adoption in higher education: Challenges and
-strategies"
+title: "Open educational resource (OER) adoption in higher education: Challenges and strategies"
 authors:
   - Wang, Tianchong
   - Towey, Dave

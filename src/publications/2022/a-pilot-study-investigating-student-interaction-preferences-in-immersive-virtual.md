@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Pilot Study Investigating Student Interaction Preferences in Immersive Virtual
-Reality Environments
+title: A Pilot Study Investigating Student Interaction Preferences in Immersive Virtual Reality Environments
 authors:
   - Gill, Amarpreet
   - Irwin, Derek

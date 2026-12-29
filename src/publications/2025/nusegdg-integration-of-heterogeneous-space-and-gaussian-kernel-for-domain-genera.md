@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "NuSegDG: Integration of heterogeneous space and Gaussian kernel for
-domain-generalized nuclei segmentation"
+title: "NuSegDG: Integration of heterogeneous space and Gaussian kernel for domain-generalized nuclei segmentation"
 authors:
   - Lou, Zhenye
   - Xu, Qing

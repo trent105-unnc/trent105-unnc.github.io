@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The dynamics of the studies of China’s science, technology and innovation
-(STI): a bibliometric analysis of an emerging field"
+title: "The dynamics of the studies of China’s science, technology and innovation (STI): a bibliometric analysis of an emerging field"
 authors:
   - Sun, Yutao
   - Cao, Cong

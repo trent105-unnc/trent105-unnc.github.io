@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "CHOCSLAT: Chinese Healthcare-Oriented Computerised Speech &amp; Language
-Assessment Tools"
+title: "CHOCSLAT: Chinese Healthcare-Oriented Computerised Speech &amp; Language Assessment Tools"
 authors:
   - Towey, Dave
   - Jin, Lixian

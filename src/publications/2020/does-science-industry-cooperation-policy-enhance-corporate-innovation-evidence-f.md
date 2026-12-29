@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Does science–industry cooperation policy enhance corporate innovation: Evidence
-from Chinese listed firms"
+title: "Does science–industry cooperation policy enhance corporate innovation: Evidence from Chinese listed firms"
 authors:
   - Xu, Rong
   - Li, Conggang

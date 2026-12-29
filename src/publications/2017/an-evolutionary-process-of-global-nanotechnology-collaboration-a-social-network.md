@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "An evolutionary process of global nanotechnology collaboration: a social
-network analysis of patents at USPTO"
+title: "An evolutionary process of global nanotechnology collaboration: a social network analysis of patents at USPTO"
 authors:
   - Liu, F.C.
   - Zhang, Na

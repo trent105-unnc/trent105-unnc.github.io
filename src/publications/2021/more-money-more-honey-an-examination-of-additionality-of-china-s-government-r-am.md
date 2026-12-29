@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: More money, more honey? An examination of additionality of China’s government
-R&amp;D subsidies
+title: More money, more honey? An examination of additionality of China’s government R&amp;D subsidies
 authors:
   - Wang, Miao
   - Boateng, Agyenim

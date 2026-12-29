@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Multimodal Decision–Fusion Network Approach for Activity Recognition in
-Firefighter Self-Contained Breathing Apparatus Endurance Training
+title: A Multimodal Decision–Fusion Network Approach for Activity Recognition in Firefighter Self-Contained Breathing Apparatus Endurance Training
 authors:
   - Chai, Xiaoqing
   - Yu, J.

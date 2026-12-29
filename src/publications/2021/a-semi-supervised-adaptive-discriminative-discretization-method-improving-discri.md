@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: A Semi-Supervised Adaptive Discriminative Discretization Method Improving
-Discrimination Power of Regularized Naive Bayes
+title: A Semi-Supervised Adaptive Discriminative Discretization Method Improving Discrimination Power of Regularized Naive Bayes
 authors:
   - Wang, Shihe
   - Ren, Jianfeng

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Criticality-Aware Negotiation-Driven Scrubbing Scheduling for Reliability
-Maximization in SRAM-Based FPGAs
+title: Criticality-Aware Negotiation-Driven Scrubbing Scheduling for Reliability Maximization in SRAM-Based FPGAs
 authors:
   - Li, Rui
   - Yu, Heng

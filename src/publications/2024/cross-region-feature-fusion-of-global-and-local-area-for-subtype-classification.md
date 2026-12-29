@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Cross-region feature fusion of global and local area for subtype classification
-prediction in cervical tumour
+title: Cross-region feature fusion of global and local area for subtype classification prediction in cervical tumour
 authors:
   - He, Jiahui
   - Xiao, Zhibo

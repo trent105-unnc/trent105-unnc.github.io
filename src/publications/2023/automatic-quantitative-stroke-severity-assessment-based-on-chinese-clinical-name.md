@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: Automatic Quantitative Stroke Severity Assessment Based on Chinese Clinical
-Named Entity Recognition with Domain-Adaptive Pre-Trained Large Language Model
+title: Automatic Quantitative Stroke Severity Assessment Based on Chinese Clinical Named Entity Recognition with Domain-Adaptive Pre-Trained Large Language Model
 authors:
   - Gu, Zhanzhong
   - Chen, Hongjie

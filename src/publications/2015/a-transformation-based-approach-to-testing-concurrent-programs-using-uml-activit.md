@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A transformation-based approach to testing concurrent programs using UML
-activity diagrams
+title: A transformation-based approach to testing concurrent programs using UML activity diagrams
 authors:
   - Sun, Chang‐ai
   - Zhao, Yan

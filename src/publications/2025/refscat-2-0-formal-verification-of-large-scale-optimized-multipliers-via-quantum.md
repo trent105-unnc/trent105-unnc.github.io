@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "RefSCAT-2.0: Formal Verification of Large-Scale Optimized Multipliers via
-Quantum-Inspired Ant Colony Optimization-Based Reference Generation"
+title: "RefSCAT-2.0: Formal Verification of Large-Scale Optimized Multipliers via Quantum-Inspired Ant Colony Optimization-Based Reference Generation"
 authors:
   - Li, Rui
   - Li, Lin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Why and how academic Olympic medals distribute? Evidence from successors in
-three top and multidisciplinary journals
+title: Why and how academic Olympic medals distribute? Evidence from successors in three top and multidisciplinary journals
 authors:
   - Lyu, Peng‐Hui
   - Zhang, Mingze

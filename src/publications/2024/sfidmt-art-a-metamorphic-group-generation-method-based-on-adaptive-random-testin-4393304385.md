@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: "Sfidmt-Art: A Metamorphic Group Generation Method Based on Adaptive Random
-Testing Applied to Source and Follow-Up Input Domains"
+title: "Sfidmt-Art: A Metamorphic Group Generation Method Based on Adaptive Random Testing Applied to Source and Follow-Up Input Domains"
 authors:
   - Ying, Zhihao
   - Towey, David

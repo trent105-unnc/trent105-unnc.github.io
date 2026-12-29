@@ -30,8 +30,9 @@ authors_orcid:
 year: 2023
 doi: https://doi.org/10.1109/compsac57700.2023.00009
 openalex_id: W4385489539
-venue: 
-abstract_screenshot: 
+venue:
+abstract_screenshot: compsac-2023-summary.png
 keywords:
   - Computer science
+
 ---

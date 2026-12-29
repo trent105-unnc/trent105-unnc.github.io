@@ -1,9 +1,6 @@
 ---
 _hidden: false
-title: "<i>Renewable Energy in China: Towards a Green Economy</i>, edited by Manhong
-Mannie Liu, Haifeng Huang, and Mike Henry. 3 vols. Singapore: Enrich
-Professional Publishing, 2014. lxvi+254 pp.; vi+220 pp.; vi+348 pp. US$308
-(cloth)."
+title: "<i>Renewable Energy in China: Towards a Green Economy</i>, edited by Manhong Mannie Liu, Haifeng Huang, and Mike Henry. 3 vols. Singapore: Enrich Professional Publishing, 2014. lxvi+254 pp.; vi+220 pp.; vi+348 pp. US$308 (cloth)."
 authors:
   - Cao, Cong
 authors_orcid:

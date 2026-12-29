@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A multiobjective single bus corridor scheduling using machine learning-based
-predictive models
+title: A multiobjective single bus corridor scheduling using machine learning-based predictive models
 authors:
   - Chen, Bing
   - Bai, Ruibin

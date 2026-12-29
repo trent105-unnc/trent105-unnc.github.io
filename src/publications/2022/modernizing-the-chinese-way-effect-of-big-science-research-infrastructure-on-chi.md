@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Modernizing the Chinese Way: Effect of Big-Science Research Infrastructure on
-China’s Indigenous Science Growth"
+title: "Modernizing the Chinese Way: Effect of Big-Science Research Infrastructure on China’s Indigenous Science Growth"
 authors:
   - Yang, Xiyi
   - Zhou, Xiaoyu

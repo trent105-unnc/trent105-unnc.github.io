@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Optimisation of transportation service network using κ -node large neighbourhood
-search
+title: Optimisation of transportation service network using κ -node large neighbourhood search
 authors:
   - Bai, Ruibin
   - Woodward, John R.

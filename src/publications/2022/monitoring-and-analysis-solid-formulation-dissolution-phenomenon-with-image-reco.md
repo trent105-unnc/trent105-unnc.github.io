@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Monitoring and Analysis Solid Formulation Dissolution Phenomenon with Image
-Recognition Technologies
+title: Monitoring and Analysis Solid Formulation Dissolution Phenomenon with Image Recognition Technologies
 authors:
   - Wang, Haoyu
   - Kwong, Chiew Foong

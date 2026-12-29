@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Remote Software Development: A Student-staff Collaboration to Build a Showcase
-Platform for Non-traditional Digital Artefacts"
+title: "Remote Software Development: A Student-staff Collaboration to Build a Showcase Platform for Non-traditional Digital Artefacts"
 authors:
   - Towey, Dave
   - Ferdinand, Kevin

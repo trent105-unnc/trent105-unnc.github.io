@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Harnessing OERs in Hong Kong Technical and Vocational Education and Training
-(TVET)
+title: Harnessing OERs in Hong Kong Technical and Vocational Education and Training (TVET)
 authors:
   - Wang, Tianchong
   - Ng, Ricky Yuk-Kwan

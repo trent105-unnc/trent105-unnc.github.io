@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Functionality-aware offloading technique for scheduling containerized edge
-applications in IoT edge computing
+title: Functionality-aware offloading technique for scheduling containerized edge applications in IoT edge computing
 authors:
   - Nkenyereye, Lionel
   - Lee, Boon Giin

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "From Abstract Concepts to Engaged Learning: An IVR Game-Based Framework for
-Physics Education"
+title: "From Abstract Concepts to Engaged Learning: An IVR Game-Based Framework for Physics Education"
 authors:
   - Zhang, Ying
   - Zhang, Ruiqi

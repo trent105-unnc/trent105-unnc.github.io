@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Teaching software testing skills: Metamorphic testing as vehicle for creativity
-and effectiveness in software testing"
+title: "Teaching software testing skills: Metamorphic testing as vehicle for creativity and effectiveness in software testing"
 authors:
   - Towey, Dave
   - Chen, Tsong Yueh

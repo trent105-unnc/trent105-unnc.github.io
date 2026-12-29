@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Quality Estimation and Optimization of Adaptive Stereo Matching Algorithms for
-Smart Vehicles
+title: Quality Estimation and Optimization of Adaptive Stereo Matching Algorithms for Smart Vehicles
 authors:
   - Chen, Fupeng
   - Yu, Heng

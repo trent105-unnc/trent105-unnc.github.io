@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "When Brokers Embrace Time: Implications of Brokerage Structure and Process on
-Firm Performance"
+title: "When Brokers Embrace Time: Implications of Brokerage Structure and Process on Firm Performance"
 authors:
   - YANG, Qinjie
   - Cao, Cong

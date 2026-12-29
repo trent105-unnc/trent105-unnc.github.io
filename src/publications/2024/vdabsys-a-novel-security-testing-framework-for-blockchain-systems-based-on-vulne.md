@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "VDABSys: A Novel Security-Testing Framework for Blockchain Systems Based
-on Vulnerability detection"
+title: "VDABSys: A Novel Security-Testing Framework for Blockchain Systems Based on Vulnerability detection"
 authors:
   - Chen, Jinfu
   - Feng, Qiaowei
@@ -21,8 +20,7 @@ authors_orcid:
 year: 2024
 doi: https://doi.org/10.1007/978-3-031-64948-6_15
 openalex_id: W4403356891
-venue: Lecture notes of the Institute for Computer Sciences, Social Informatics and
-Telecommunications Engineering
+venue: Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
 abstract_screenshot: 
 keywords:
   - Blockchain

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Geo-fenced parking station planning and user incentive scheme for bike sharing
-system management
+title: Geo-fenced parking station planning and user incentive scheme for bike sharing system management
 authors:
   - Ma, Mingyu
   - Jin, Huan

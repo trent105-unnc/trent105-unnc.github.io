@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "SGF-SCA: A Spatial Gated Framework with Shared Channel Attention for Breast
-Ultrasound Image Segmentation"
+title: "SGF-SCA: A Spatial Gated Framework with Shared Channel Attention for Breast Ultrasound Image Segmentation"
 authors:
   - Xu, Tianyu
   - Li, Yue

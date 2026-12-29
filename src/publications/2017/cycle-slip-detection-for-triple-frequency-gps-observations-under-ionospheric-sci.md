@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Cycle-slip Detection for Triple-frequency GPS Observations Under Ionospheric
-Scintillation
+title: Cycle-slip Detection for Triple-frequency GPS Observations Under Ionospheric Scintillation
 authors:
   - Zhao, Dongsheng
   - Roberts, Gethin Wyn
@@ -17,9 +16,7 @@ authors_orcid:
 year: 2017
 doi: https://doi.org/10.33012/2017.15326
 openalex_id: W2774670889
-venue: Proceedings of the Satellite Division's International Technical Meeting
-(Online)/Proceedings of the Satellite Division's International Technical Meeting
-(CD-ROM)
+venue: Proceedings of the Satellite Division's International Technical Meeting (Online)/Proceedings of the Satellite Division's International Technical Meeting (CD-ROM)
 abstract_screenshot: 
 keywords:
   - Scintillation

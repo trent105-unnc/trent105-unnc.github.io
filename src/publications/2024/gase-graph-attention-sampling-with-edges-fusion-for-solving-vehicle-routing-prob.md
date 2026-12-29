@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Gase: graph attention sampling with edges fusion for solving vehicle routing
-problems"
+title: "Gase: graph attention sampling with edges fusion for solving vehicle routing problems"
 authors:
   - Wang, Zhenwei
   - Bai, Ruibin
@@ -18,7 +17,7 @@ year: 2024
 doi: https://doi.org/10.1007/s12293-024-00428-0
 openalex_id: W4401363951
 venue: Memetic Computing
-abstract_screenshot: 
+abstract_screenshot: gase-graph-attention-sampling-with-edges-fusion-for-solving-vehicle-routing-prob.png
 keywords:
   - Computer science
   - Adjacency matrix
@@ -32,4 +31,5 @@ keywords:
   - Graph embedding
   - Artificial intelligence
   - Algorithm
+
 ---

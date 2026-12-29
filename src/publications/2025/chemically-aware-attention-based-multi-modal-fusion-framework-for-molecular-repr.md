@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Chemically-aware Attention-based Multi-modal Fusion Framework for Molecular
-Representation Learning
+title: Chemically-aware Attention-based Multi-modal Fusion Framework for Molecular Representation Learning
 authors:
   - Liu, Yu
   - Hirst, Jonathan D.

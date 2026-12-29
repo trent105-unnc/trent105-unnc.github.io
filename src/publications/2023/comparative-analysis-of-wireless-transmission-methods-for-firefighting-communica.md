@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Comparative Analysis of Wireless Transmission Methods for Firefighting
-Communication in Challenging Indoor Environments
+title: Comparative Analysis of Wireless Transmission Methods for Firefighting Communication in Challenging Indoor Environments
 authors:
   - Lee, Boon Giin
   - Wu, Renjie

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "NORB: A Stream-Based and Non-Blocking FPGA Accelerator for ORB Feature
-Extraction"
+title: "NORB: A Stream-Based and Non-Blocking FPGA Accelerator for ORB Feature Extraction"
 authors:
   - Zhang, Qixing
   - Sun, Hao

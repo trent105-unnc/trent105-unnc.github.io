@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "MulAD: A log-based anomaly detection approach for distributed systems using
-multi-pattern and multi-model fusion"
+title: "MulAD: A log-based anomaly detection approach for distributed systems using multi-pattern and multi-model fusion"
 authors:
   - Wei, Xinjie
   - Sun, Chang-Ai

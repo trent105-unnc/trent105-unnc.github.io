@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "LibSCAT: Library-Based Formal Verification of Heavily Optimized Multipliers via
-GNN-Guided Reference Selection"
+title: "LibSCAT: Library-Based Formal Verification of Heavily Optimized Multipliers via GNN-Guided Reference Selection"
 authors:
   - Li, Rui
   - Fujita, Masahiro

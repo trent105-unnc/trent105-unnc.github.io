@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "TM-UNet: Token-Memory Enhanced Sequential Modeling for Efficient Medical Image
-Segmentation"
+title: "TM-UNet: Token-Memory Enhanced Sequential Modeling for Efficient Medical Image Segmentation"
 authors:
   - Jiao, Yaxuan
   - Xu, Qing

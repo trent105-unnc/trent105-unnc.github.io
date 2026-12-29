@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: The Force of Compensation, a Multi-stage Incentive Mechanism Model for Federated
-Learning
+title: The Force of Compensation, a Multi-stage Incentive Mechanism Model for Federated Learning
 authors:
   - Xu, Han
   - Nanda, Priyadarsi

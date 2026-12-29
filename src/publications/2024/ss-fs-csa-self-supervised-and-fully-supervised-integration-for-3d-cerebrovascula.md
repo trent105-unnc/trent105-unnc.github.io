@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "SS-FS CSA: Self-Supervised and Fully Supervised Integration for 3D
-Cerebrovascular Segmentation"
+title: "SS-FS CSA: Self-Supervised and Fully Supervised Integration for 3D Cerebrovascular Segmentation"
 authors:
   - Niu, Chenxi
   - Liu, Ziyu

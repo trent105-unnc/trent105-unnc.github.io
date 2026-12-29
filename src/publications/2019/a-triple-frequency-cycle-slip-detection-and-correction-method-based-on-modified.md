@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A triple-frequency cycle slip detection and correction method based on modified
-HMW combinations applied on GPS and BDS
+title: A triple-frequency cycle slip detection and correction method based on modified HMW combinations applied on GPS and BDS
 authors:
   - Zhao, Dongsheng
   - Roberts, Gethin Wyn

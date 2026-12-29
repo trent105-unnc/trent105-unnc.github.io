@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Effects of foreign acquisitions on financial constraints, productivity and
-investment in R&amp;D of target firms in China
+title: Effects of foreign acquisitions on financial constraints, productivity and investment in R&amp;D of target firms in China
 authors:
   - Chen, Yuhuilin
   - Hua, Xiuping

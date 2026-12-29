@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Efficient Resource Allocation Using Service Function Chain in Agricultural
-Consumer Electronics
+title: Efficient Resource Allocation Using Service Function Chain in Agricultural Consumer Electronics
 authors:
   - Yao, Jiamin
   - Qiao, Sibo

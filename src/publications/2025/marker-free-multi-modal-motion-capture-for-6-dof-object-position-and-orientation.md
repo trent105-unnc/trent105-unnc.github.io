@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Marker-Free Multi-Modal Motion Capture for 6-DoF Object Position and Orientation
-Estimation
+title: Marker-Free Multi-Modal Motion Capture for 6-DoF Object Position and Orientation Estimation
 authors:
   - Jia, Fuhua
   - Yang, Xiaoying

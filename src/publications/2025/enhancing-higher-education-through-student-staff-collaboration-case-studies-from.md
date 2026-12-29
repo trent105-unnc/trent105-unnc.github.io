@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Enhancing higher education through student-staff collaboration: case studies
-from a Sino-foreign institution"
+title: "Enhancing higher education through student-staff collaboration: case studies from a Sino-foreign institution"
 authors:
   - Lee, Boon Giin
   - Gill, Amarpreet

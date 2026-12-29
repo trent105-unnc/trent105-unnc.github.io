@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Candidate test set reduction for adaptive random testing: An overheads
-reduction technique"
+title: "Candidate test set reduction for adaptive random testing: An overheads reduction technique"
 authors:
   - Huang, Rubing
   - Chen, Haibo

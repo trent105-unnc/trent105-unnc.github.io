@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A variable neighborhood search algorithm with reinforcement learning for a
-real-life periodic vehicle routing problem with time windows and open routes
+title: A variable neighborhood search algorithm with reinforcement learning for a real-life periodic vehicle routing problem with time windows and open routes
 authors:
   - Chen, Binhui
   - Qu, Rong

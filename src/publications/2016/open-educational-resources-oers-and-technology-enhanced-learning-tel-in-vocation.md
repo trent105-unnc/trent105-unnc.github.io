@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Open Educational Resources (OERs) and Technology Enhanced Learning (TEL) in
-Vocational and Professional Education and Training (VPET)
+title: Open Educational Resources (OERs) and Technology Enhanced Learning (TEL) in Vocational and Professional Education and Training (VPET)
 authors:
   - Towey, Dave
   - Ng, Ricky Yuk-Kwan

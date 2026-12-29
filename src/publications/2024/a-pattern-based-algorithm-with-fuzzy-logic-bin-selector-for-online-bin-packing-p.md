@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A pattern-based algorithm with fuzzy logic bin selector for online bin packing
-problem
+title: A pattern-based algorithm with fuzzy logic bin selector for online bin packing problem
 authors:
   - Lin, Bingchen
   - Li, Jiawei

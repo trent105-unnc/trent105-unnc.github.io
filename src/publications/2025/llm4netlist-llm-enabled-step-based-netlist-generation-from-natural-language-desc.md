@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "LLM4Netlist: LLM-Enabled Step-Based Netlist Generation From Natural Language
-Description"
+title: "LLM4Netlist: LLM-Enabled Step-Based Netlist Generation From Natural Language Description"
 authors:
   - Ye, Kailiang
   - Yang, Qingyu

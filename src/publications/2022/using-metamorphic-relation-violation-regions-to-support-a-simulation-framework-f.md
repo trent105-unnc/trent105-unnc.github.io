@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Using Metamorphic Relation Violation Regions to Support a Simulation Framework
-for the Process of Metamorphic Testing
+title: Using Metamorphic Relation Violation Regions to Support a Simulation Framework for the Process of Metamorphic Testing
 authors:
   - Ying, Zhihao
   - Bellotti, Anthony

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Guidewire Endpoint Detection Based on Pixel Adjacent Relation in Robot-assisted
-Cardiovascular Interventions
+title: Guidewire Endpoint Detection Based on Pixel Adjacent Relation in Robot-assisted Cardiovascular Interventions
 authors:
   - Du, Wenjing
   - Yi, Guanlin

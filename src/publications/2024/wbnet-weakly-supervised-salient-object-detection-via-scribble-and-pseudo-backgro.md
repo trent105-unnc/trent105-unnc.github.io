@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "WBNet: Weakly-supervised salient object detection via scribble and
-pseudo-background priors"
+title: "WBNet: Weakly-supervised salient object detection via scribble and pseudo-background priors"
 authors:
   - Wang, Yi
   - Wang, Ruili

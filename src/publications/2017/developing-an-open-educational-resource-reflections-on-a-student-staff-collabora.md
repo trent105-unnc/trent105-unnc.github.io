@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Developing an Open Educational Resource: Reflections on a Student-Staff
-Collaboration"
+title: "Developing an Open Educational Resource: Reflections on a Student-Staff Collaboration"
 authors:
   - Towey, Dave
   - Foster, David A.

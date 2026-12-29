@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Differential Effects of Virtual and Augmented Reality on Social Presence and
-Engagement in Collaborative Gaming for Unfamiliar Users
+title: Differential Effects of Virtual and Augmented Reality on Social Presence and Engagement in Collaborative Gaming for Unfamiliar Users
 authors:
   - Zheng, Lijie
   - Cheng, Guoyueyang

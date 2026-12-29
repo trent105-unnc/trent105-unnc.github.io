@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Evaluating Microlearning: A Cross-faculty Case Study of a Sino-foreign
-University"
+title: "Evaluating Microlearning: A Cross-faculty Case Study of a Sino-foreign University"
 authors:
   - Krygier, David
   - Knowles, Lauren Ruth

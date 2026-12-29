@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Wi-ViTAL: Domain Generalization of Wireless Human Activity Recognition Using
-Linear Attention Vision Transformer With Adversarial Learning"
+title: "Wi-ViTAL: Domain Generalization of Wireless Human Activity Recognition Using Linear Attention Vision Transformer With Adversarial Learning"
 authors:
   - Li, Yeqin
   - Chieng, David

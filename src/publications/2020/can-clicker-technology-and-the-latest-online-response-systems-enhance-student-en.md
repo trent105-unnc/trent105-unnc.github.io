@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Can Clicker Technology and the Latest Online Response Systems Enhance Student
-Engagement? A Comparative Study of Two Approaches
+title: Can Clicker Technology and the Latest Online Response Systems Enhance Student Engagement? A Comparative Study of Two Approaches
 authors:
   - Lamb, Doran
   - Knowles, Lauren

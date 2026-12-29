@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Deep Reinforcement Learning Assisted Genetic Programming Ensemble
-Hyper-Heuristics for Dynamic Scheduling of Container Port Trucks
+title: Deep Reinforcement Learning Assisted Genetic Programming Ensemble Hyper-Heuristics for Dynamic Scheduling of Container Port Trucks
 authors:
   - Chen, Xinan
   - Bai, Ruibin

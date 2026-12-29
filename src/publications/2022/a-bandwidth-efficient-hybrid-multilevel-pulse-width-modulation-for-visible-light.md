@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "A Bandwidth Efficient Hybrid Multilevel Pulse Width Modulation for Visible
-Light Communication System: Experimental and Theoretical Evaluation"
+title: "A Bandwidth Efficient Hybrid Multilevel Pulse Width Modulation for Visible Light Communication System: Experimental and Theoretical Evaluation"
 authors:
   - Sejan, Mohammad Abrar Shakil
   - Naik, Ramavath Prasad

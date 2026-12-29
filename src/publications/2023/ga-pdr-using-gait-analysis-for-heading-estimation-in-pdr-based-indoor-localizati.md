@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "GA-PDR: Using Gait Analysis for Heading Estimation in PDR Based Indoor
-Localization System"
+title: "GA-PDR: Using Gait Analysis for Heading Estimation in PDR Based Indoor Localization System"
 authors:
   - Wu, Renjie
   - Pike, Matthew

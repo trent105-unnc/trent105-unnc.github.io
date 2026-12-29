@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "De-LightSAM: Modality-Decoupled Lightweight SAM for Generalizable Medical
-Segmentation"
+title: "De-LightSAM: Modality-Decoupled Lightweight SAM for Generalizable Medical Segmentation"
 authors:
   - Xu, Qing
   - Li, Jiaxuan
@@ -28,7 +27,7 @@ year: 2025
 doi: https://doi.org/10.1109/tcsvt.2025.3621309
 openalex_id: W4415178648
 venue: IEEE Transactions on Circuits and Systems for Video Technology
-abstract_screenshot: 
+abstract_screenshot: de-lightsam-modality-decoupled-lightweight-sam-for-generalizable-medical-segment.png
 keywords:
   - Segmentation
   - Decoding methods
@@ -39,6 +38,7 @@ keywords:
   - Pattern recognition (psychology)
   - Leverage (statistics)
   - Feature extraction
+
 ---
 
 The universality of deep neural networks across different modalities and their generalization capabilities to unseen domains play an essential role in medical image segmentation. The recent segment anything model (SAM) has demonstrated strong adaptability across diverse natural scenarios. However, the huge computational costs, demand for manual annotations as prompts and conflict-prone decoding process of SAM degrade its generalization capabilities in medical scenarios. To address these limitations, we propose a modality-decoupled lightweight SAM for domain-generalized medical image segmentation, named De-LightSAM. Specifically, we first devise a lightweight domain-controllable image encoder (DC-Encoder) that produces discriminative visual features for diverse modalities. Further, we introduce the self-patch prompt generator (SP-Generator) to automatically generate high-quality dense prompt embeddings for guiding segmentation decoding. Finally, we design the query-decoupled modality decoder (QM-Decoder) that leverages a one-to-one strategy to provide an independent decoding channel for every modality, preventing mutual knowledge interference of different modalities. Moreover, we design a multi-modal decoupled knowledge distillation (MDKD) strategy to leverage robust common knowledge to complement domain-specific medical feature representations. Extensive experiments indicate that De-LightSAM outperforms state-of-the-arts in diverse medical imaging segmentation tasks, displaying superior modality universality and generalization capabilities. Especially, De-LightSAM uses only 2.0% parameters compared to SAM-H. The source code is available at https://github.com/xq141839/De-LightSAM.

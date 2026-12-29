@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Evidence and belief in regulatory decisions – Incorporating expected utility
-into decision modelling
+title: Evidence and belief in regulatory decisions – Incorporating expected utility into decision modelling
 authors:
   - Li, Jiawei
   - Davies, Gareth

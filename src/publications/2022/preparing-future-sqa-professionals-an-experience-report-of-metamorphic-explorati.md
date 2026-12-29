@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Preparing Future SQA Professionals: An Experience Report of Metamorphic
-Exploration of an Autonomous Driving System"
+title: "Preparing Future SQA Professionals: An Experience Report of Metamorphic Exploration of an Autonomous Driving System"
 authors:
   - Zhang, Yifan
   - Pike, Matthew

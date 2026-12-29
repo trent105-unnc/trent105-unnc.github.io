@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Abstract Test Case Prioritization Using Repeated Small-Strength
-Level-Combination Coverage
+title: Abstract Test Case Prioritization Using Repeated Small-Strength Level-Combination Coverage
 authors:
   - Huang, Rubing
   - Sun, Weifeng

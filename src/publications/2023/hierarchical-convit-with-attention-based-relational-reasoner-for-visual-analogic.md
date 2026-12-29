@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Hierarchical ConViT with Attention-Based Relational Reasoner for Visual
-Analogical Reasoning
+title: Hierarchical ConViT with Attention-Based Relational Reasoner for Visual Analogical Reasoning
 authors:
   - He, Wentao
   - Zhang, Jialu

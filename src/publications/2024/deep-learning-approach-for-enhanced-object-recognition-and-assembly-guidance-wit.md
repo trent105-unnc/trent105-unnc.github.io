@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Deep Learning Approach for Enhanced Object Recognition and Assembly Guidance
-with Augmented Reality
+title: Deep Learning Approach for Enhanced Object Recognition and Assembly Guidance with Augmented Reality
 authors:
   - Lee, Boon Giin
   - Wang, Xiaoying

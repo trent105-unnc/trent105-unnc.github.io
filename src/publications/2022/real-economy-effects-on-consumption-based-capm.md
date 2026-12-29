@@ -15,7 +15,7 @@ year: 2022
 doi: https://doi.org/10.3390/math10030360
 openalex_id: W4210802171
 venue: Mathematics
-abstract_screenshot: 
+abstract_screenshot: real-economy-effects-on-consumption-based-capm.png
 keywords:
   - Capital asset pricing model
   - Real estate
@@ -30,6 +30,7 @@ keywords:
   - Finance
   - Engineering
   - Context (archaeology)
+
 ---
 
 The consumption-based capital asset pricing model (CCAPM) is an attractive research field in finance, and extant studies have examined the impacts of different factors towards traditional CCAPM, intending to improve the model from the practical perspective. In this paper, we comprehensively scrutinize the real economy effects on the CCAPM by comprising expenditure on durable, expenditure on non-durable goods, services, and real estate four factors. Our study pays great attention to the real economy effect on the CCAPM based on two types of portfolios. By employing both time-series and cross-sectional analysis, our empirical results suggest that the real economy factors can help traditional CCAPM to produce better asset pricing results. Particularly, incorporating the real estate component into the CCAPM model can improve its explanation power on the stock market risk. Our results are potentially useful for investors, portfolios managers and policy makers towards the CCAPM.

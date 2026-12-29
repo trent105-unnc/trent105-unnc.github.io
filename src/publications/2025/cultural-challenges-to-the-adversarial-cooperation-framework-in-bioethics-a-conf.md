@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Cultural challenges to the adversarial cooperation framework in bioethics: a
-Confucian critique"
+title: "Cultural challenges to the adversarial cooperation framework in bioethics: a Confucian critique"
 authors:
   - Wu, Shengbo
   - Cao, Cong

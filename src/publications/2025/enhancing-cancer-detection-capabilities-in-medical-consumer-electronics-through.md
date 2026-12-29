@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Enhancing Cancer Detection Capabilities in Medical Consumer Electronics Through
-Split Federated Learning and Deep Learning Optimization
+title: Enhancing Cancer Detection Capabilities in Medical Consumer Electronics Through Split Federated Learning and Deep Learning Optimization
 authors:
   - Li, Xinyue
   - Lin, Qiao

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "TSCF-Net: A Temporal-Spectral Cross-Fusion Network for Low-Channel EEG Motor
-Imagery Classification"
+title: "TSCF-Net: A Temporal-Spectral Cross-Fusion Network for Low-Channel EEG Motor Imagery Classification"
 authors:
   - Jiao, Yang
   - Cui, Mingzhe

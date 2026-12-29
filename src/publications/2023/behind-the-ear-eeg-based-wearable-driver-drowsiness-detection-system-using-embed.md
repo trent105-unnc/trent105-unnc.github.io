@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Behind-the-Ear EEG-Based Wearable Driver Drowsiness Detection System Using
-Embedded Tiny Neural Networks
+title: Behind-the-Ear EEG-Based Wearable Driver Drowsiness Detection System Using Embedded Tiny Neural Networks
 authors:
   - Nguyen, Ha-Trung
   - Mai, Ngoc-Dau

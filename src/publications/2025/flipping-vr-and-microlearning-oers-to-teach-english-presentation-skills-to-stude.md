@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Flipping VR and Microlearning OERs to Teach English Presentation Skills to
-Students in a Sino-Foreign University
+title: Flipping VR and Microlearning OERs to Teach English Presentation Skills to Students in a Sino-Foreign University
 authors:
   - Lee, Anson
   - Song, Lindsay Elle Chiara

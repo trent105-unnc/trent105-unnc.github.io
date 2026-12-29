@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "CLIF: Cross-Layer Information Fusion for Stereo Matching and its Hardware
-Implementation"
+title: "CLIF: Cross-Layer Information Fusion for Stereo Matching and its Hardware Implementation"
 authors:
   - Chen, Fupeng
   - Liu, Xinzhe

@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "FiDRL: Flexible Invocation-Based Deep Reinforcement Learning for DVFS
-Scheduling in Embedded Systems"
+title: "FiDRL: Flexible Invocation-Based Deep Reinforcement Learning for DVFS Scheduling in Embedded Systems"
 authors:
   - Li, Jingjin
   - Jiang, Weixiong

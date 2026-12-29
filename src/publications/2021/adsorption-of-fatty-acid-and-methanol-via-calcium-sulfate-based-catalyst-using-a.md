@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Adsorption of fatty acid and methanol via calcium sulfate-based catalyst using a
-density functional theory approach
+title: Adsorption of fatty acid and methanol via calcium sulfate-based catalyst using a density functional theory approach
 authors:
   - Sun, Yong
   - Hu, Jin
@@ -18,7 +17,7 @@ year: 2021
 doi: https://doi.org/10.1088/1742-6596/2047/1/012016
 openalex_id: W3210331220
 venue: Journal of Physics Conference Series
-abstract_screenshot: 
+abstract_screenshot: adsorption-of-fatty-acid-and-methanol-via-calcium-sulfate-based-catalyst-using-a.png
 keywords:
   - Adsorption
   - Methanol
@@ -34,6 +33,7 @@ keywords:
   - Physical chemistry
   - Organic chemistry
   - Crystallography
+
 ---
 
 Abstract This paper reports the molecular simulation of catalytic adsorption of the model compounds (simulated fatty acid and methanol) via the density functional theory (DFT) approach. The catalyst was prepared from an improved clean wet process using phosphorous rock as the raw materials. The adsorptions of the model compounds on the catalyst were simulated. The associated energies during adsorption were calculated. The proposed the detailed simulation offers great details of molecular adsorptions of the model compounds on the created crystallite lattice surface during adsorption.

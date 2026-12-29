@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Cold chain configuration design: location-allocation decision-making using
-coordination, value deterioration, and big data approximation"
+title: "Cold chain configuration design: location-allocation decision-making using coordination, value deterioration, and big data approximation"
 authors:
   - Singh, Adarsh Kumar
   - Subramanian, Nachiappan

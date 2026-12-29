@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Decoupling in science and education: A collateral damage beyond deteriorating
-US–China relations"
+title: "Decoupling in science and education: A collateral damage beyond deteriorating US–China relations"
 authors:
   - Tang, Li
   - Cao, Cong

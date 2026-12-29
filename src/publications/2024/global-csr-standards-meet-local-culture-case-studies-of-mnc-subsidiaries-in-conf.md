@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Global CSR Standards Meet Local Culture: Case Studies of MNC Subsidiaries in
-Confucian China"
+title: "Global CSR Standards Meet Local Culture: Case Studies of MNC Subsidiaries in Confucian China"
 authors:
   - LI, Jianliang
   - Cao, Cong

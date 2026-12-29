@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: How Did Exchange Rate Impact China’s Asset Returns? The Structural Break and
-Transmission Channels
+title: How Did Exchange Rate Impact China’s Asset Returns? The Structural Break and Transmission Channels
 authors:
   - Hua, Xiuping
   - Sun, Laixiang

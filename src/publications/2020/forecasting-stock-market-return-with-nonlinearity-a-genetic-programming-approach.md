@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Forecasting stock market return with nonlinearity: a genetic programming
-approach"
+title: "Forecasting stock market return with nonlinearity: a genetic programming approach"
 authors:
   - Ding, Shusheng
   - Cui, Tianxiang

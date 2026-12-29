@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: Leading or Facilitating? —— the Appropriate Role of Governmental Venture Capital
-in China
+title: Leading or Facilitating? —— the Appropriate Role of Governmental Venture Capital in China
 authors:
   - Xia, Zhoubo
   - Hua, Xiuping

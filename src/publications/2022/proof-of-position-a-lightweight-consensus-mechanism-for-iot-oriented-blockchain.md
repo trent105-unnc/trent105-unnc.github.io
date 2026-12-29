@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "Proof of Position: A Lightweight Consensus Mechanism for IoT Oriented
-Blockchain"
+title: "Proof of Position: A Lightweight Consensus Mechanism for IoT Oriented Blockchain"
 authors:
   - Wan, Zhitao
   - Zhang, Heng

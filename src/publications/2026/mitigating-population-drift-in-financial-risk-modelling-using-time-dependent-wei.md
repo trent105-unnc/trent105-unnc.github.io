@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Mitigating Population Drift in Financial Risk Modelling using Time-dependent
-Weighted Loss Functions in Neural Networks
+title: Mitigating Population Drift in Financial Risk Modelling using Time-dependent Weighted Loss Functions in Neural Networks
 authors:
   - Goh, Chang Chuan
   - Bellotti, Anthony

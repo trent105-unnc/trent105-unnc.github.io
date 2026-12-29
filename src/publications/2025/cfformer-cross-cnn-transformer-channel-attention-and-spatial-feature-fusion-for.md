@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "CFFormer: Cross CNN-Transformer channel attention and spatial feature fusion
-for improved segmentation of heterogeneous medical images"
+title: "CFFormer: Cross CNN-Transformer channel attention and spatial feature fusion for improved segmentation of heterogeneous medical images"
 authors:
   - Li, Jiaxuan
   - Xu, Qing

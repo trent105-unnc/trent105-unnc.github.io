@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: QoS prediction of cloud services by selective ensemble learning on
-prefilling‐based matrix factorizations
+title: QoS prediction of cloud services by selective ensemble learning on prefilling‐based matrix factorizations
 authors:
   - Mao, Chengying
   - Chen, Jifu

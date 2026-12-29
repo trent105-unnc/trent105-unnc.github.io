@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Radar gait recognition using Dual-branch Swin Transformer with Asymmetric
-Attention Fusion
+title: Radar gait recognition using Dual-branch Swin Transformer with Asymmetric Attention Fusion
 authors:
   - He, Wentao
   - Ren, Jianfeng

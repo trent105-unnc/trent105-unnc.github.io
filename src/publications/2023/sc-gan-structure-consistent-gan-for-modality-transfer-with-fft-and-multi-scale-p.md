@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "SC-GAN: Structure Consistent GAN for Modality Transfer with FFT and Multi-Scale
-Perception"
+title: "SC-GAN: Structure Consistent GAN for Modality Transfer with FFT and Multi-Scale Perception"
 authors:
   - Xi, Ruiling
   - Zhang, Yinglin

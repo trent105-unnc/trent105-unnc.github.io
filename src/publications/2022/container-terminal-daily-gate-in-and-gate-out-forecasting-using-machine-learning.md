@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Container terminal daily gate in and gate out forecasting using machine learning
-methods
+title: Container terminal daily gate in and gate out forecasting using machine learning methods
 authors:
   - Jin, Jiahuan
   - Ma, Mingyu

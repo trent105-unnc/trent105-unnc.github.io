@@ -1,7 +1,6 @@
 ---
 _hidden: true
-title: "GASE: Graph Attention Sampling with Edges Fusion for Solving Vehicle Routing
-Problems"
+title: "GASE: Graph Attention Sampling with Edges Fusion for Solving Vehicle Routing Problems"
 authors:
   - Wang, Zhenwei
   - Bai, Ruibin

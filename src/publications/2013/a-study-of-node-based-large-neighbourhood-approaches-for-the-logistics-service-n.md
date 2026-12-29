@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: A Study of Node Based Large Neighbourhood Approaches for the Logistics Service
-Network Optimisation
+title: A Study of Node Based Large Neighbourhood Approaches for the Logistics Service Network Optimisation
 authors:
   - Bai, Ruibin
   - Hong-hua, Gan

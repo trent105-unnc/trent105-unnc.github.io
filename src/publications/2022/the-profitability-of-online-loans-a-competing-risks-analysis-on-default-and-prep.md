@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "The profitability of online loans: A competing risks analysis on default and
-prepayment"
+title: "The profitability of online loans: A competing risks analysis on default and prepayment"
 authors:
   - Li, Zhiyong
   - Li, Aimin

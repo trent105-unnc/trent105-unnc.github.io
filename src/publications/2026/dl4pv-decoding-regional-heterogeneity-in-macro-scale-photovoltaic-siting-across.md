@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: "DL4PV: Decoding Regional Heterogeneity in Macro-scale Photovoltaic Siting
-across China Using Interpretable Deep Learning"
+title: "DL4PV: Decoding Regional Heterogeneity in Macro-scale Photovoltaic Siting across China Using Interpretable Deep Learning"
 authors:
   - Shen, J. M.
   - Zheng, Fanghao

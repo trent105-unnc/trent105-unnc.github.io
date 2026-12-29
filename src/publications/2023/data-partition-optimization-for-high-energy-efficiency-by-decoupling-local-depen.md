@@ -1,7 +1,6 @@
 ---
 _hidden: false
-title: Data Partition Optimization for High Energy Efficiency by Decoupling Local
-Dependence in Holographic Video Decoder
+title: Data Partition Optimization for High Energy Efficiency by Decoupling Local Dependence in Holographic Video Decoder
 authors:
   - Liu, Xinzhe
   - Luo, Jianwen
