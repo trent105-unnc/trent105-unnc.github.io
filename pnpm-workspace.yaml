@@ -9,5 +9,6 @@ allowBuilds:
   esbuild: false
   sharp: true
   vue-demi: false
+
 minimumReleaseAgeExclude:
   - '@markuxt/markuxt'
