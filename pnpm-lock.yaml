@@ -12,8 +12,8 @@ importers:
         specifier: ^1.4.2
         version: 1.4.2(vue@3.5.46(typescript@5.9.3))
       '@markuxt/markuxt':
-        specifier: ^0.1.43
-        version: 0.1.43(61c942b68cc7364e4bc38cdee30b1d0b)
+        specifier: ^0.1.44
+        version: 0.1.44(61c942b68cc7364e4bc38cdee30b1d0b)
       '@nuxt/content':
         specifier: ^2.13.4
         version: 2.13.4(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2))(magicast@0.5.5)(nuxt@4.7.0(e28760fe99f52f5158897a625f8aa6f1))(srvx@1.0.8)(supports-color@10.2.2)(vue@3.5.46(typescript@5.9.3))
@@ -930,8 +930,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@markuxt/markuxt@0.1.43':
-    resolution: {integrity: sha512-hlPTawv4LrD4ccVED738so+QcaR+lac6CAVHWJMB18WHZdBhyCqT6l0WgwXa/9XG4iaqKw2cjR//uogYXzrW/g==}
+  '@markuxt/markuxt@0.1.44':
+    resolution: {integrity: sha512-O3YYtBf1/G6bslIcmQHGYJ/pNeFw8i6PtQAt3Aykn/HjdY7kkasqDIWzplqZZpTRb2hPeUL5mXqy/kBYceKFcg==}
 
   '@mermaid-js/parser@1.1.1':
     resolution: {integrity: sha512-VuHdsYMK1bT6X2JbcAaWAhugTRvRBRyuZgd+c22swUeI9g/ntaxF7CY7dYarhZovofCbUNO0G7JesfmNtjYOCw==}
@@ -6334,7 +6334,7 @@ snapshots:
       - encoding
       - supports-color
 
-  '@markuxt/markuxt@0.1.43(61c942b68cc7364e4bc38cdee30b1d0b)':
+  '@markuxt/markuxt@0.1.44(61c942b68cc7364e4bc38cdee30b1d0b)':
     dependencies:
       '@icon-park/vue-next': 1.4.2(vue@3.5.46(typescript@5.9.3))
       '@nuxt/content': 2.13.4(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2))(magicast@0.5.5)(nuxt@4.7.0(e28760fe99f52f5158897a625f8aa6f1))(srvx@1.0.8)(supports-color@10.2.2)(vue@3.5.46(typescript@5.9.3))
