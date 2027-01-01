@@ -4,7 +4,7 @@ role: Core Member
 title: Professor
 department: Department of Computer Science
 email:
-image: assets/41.png
+image: assets/anthony-belloti.png
 category: staff
 interests:
   - Machine Learning and Credit Risk Model
