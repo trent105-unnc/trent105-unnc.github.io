@@ -1,0 +1,220 @@
+---
+_hidden: false
+title: "The Brain Tumor Segmentation (BraTS) Challenge: Local Synthesis of Healthy Brain Tissue via Inpainting"
+authors:
+  - Kofler, Florian
+  - Meissen, Felix
+  - Steinbauer, Felix
+  - Graf, Robert
+  - Ehrlich, Stefan K.
+  - Reinke, Annika
+  - Oswald, Eva
+  - Waldmannstetter, Diana
+  - Hoelzl, Friedrich
+  - Horvath, Izabela
+  - Turgut, Oezguen
+  - Shit, Suprosanna
+  - Bukas, Christina
+  - Yang, Kaiyuan
+  - Paetzold, Johannes Christian
+  - Rosa, Ezequiel de da
+  - Mekki, Isra
+  - Vinayahalingam, Shankeeth
+  - Kassem, Hasan
+  - Zhang, Juexin
+  - Chen, Ke
+  - Weng, Ying
+  - Durrer, Alicia
+  - Cattin, Philippe Claude
+  - Wolleb, Julia
+  - Sadique, M. S.
+  - Rahman, M. M.
+  - Farzana, Walia
+  - Temtam, Ahmed G.
+  - Iftekharuddin, K. M.
+  - Adewole, Maruf
+  - Anwar, Syed Muhammad
+  - Baid, Ujjwal
+  - Janas, Anastasia
+  - Kazerooni, Anahita Fathi
+  - LaBella, Dominic
+  - Li, Hongwei
+  - Moawad, Ahmed W.
+  - Conte, Gian Marco
+  - Farahani, Keyvan
+  - Eddy, James A.
+  - Sheller, Micah J.
+  - Pati, Sarthak
+  - Karagyris, Alexandros
+  - Aristizabal, Alejandro
+  - Bergquist, Timothy R.
+  - Chung, Verena
+  - Shinohara, Russell Taki
+  - Dako, Farouk
+  - Wiggins, Walter F.
+  - Reitman, Zachary J.
+  - Wang, Chunhao
+  - Liu, Xinyang
+  - Jiang, Zhifan
+  - Johanson, Elaine
+  - Meier, Zeke
+  - Familiar, Ariana M.
+  - Davatzikos, Christos A.
+  - Freymann, John
+  - Kirby, Justin
+  - Bilello, Michel
+  - Fathallah‐Shaykh, Hassan M.
+  - Wiest, Roland
+  - Kirschke, Jan Stefan
+  - Colen, Rivka R.
+  - Kotrotsou, Aikaterini
+  - LaMontagne, Pamela
+  - Marcus, Daniel S.
+  - Milchenko, Mikhail V.
+  - Nazeri, Arash
+  - Weber, Marc‐André
+  - Mahajan, Abhishek
+  - Mohan, Suyash
+  - Mongan, John
+  - Hess, Christopher Paul
+  - Cha, Soonmee
+  - Villanueva-Meyer, Javier E.
+  - Colak, Errol
+  - Crivellaro, Priscila Sacilotto
+  - András, Jakab
+  - Fatade, Abiodun
+  - Omidiji, Olubukola Abeni Titilayo
+  - Lagos, Rachel Akinola
+  - Olatunji, Olubunmi O.
+  - Khanna, Goldey
+  - Kirkpatrick, John P.
+  - Alonso‐Basanta, Michelle
+  - Rashid, Arif
+  - Bornhorst, Miriam
+  - Nabavizadeh, Ali
+  - Leporé, Natasha
+  - Palmer, Joshua
+  - Porras, Antonio R.
+  - Albrecht, Jacob W.
+  - Anazodo, Udunna C.
+  - Aboian, Mariam S.
+  - Calabrese, Evan D.
+  - Rudie, Jeffrey D.
+  - Linguraru, Marius George
+  - Iglesias, Juan Eugenio
+authors_orcid:
+  - 0000-0003-0642-7884
+  - 0000-0002-2557-2131
+  - 0000-0003-3839-3973
+  - 0000-0001-6656-3680
+  - 0000-0002-3634-6973
+  - 0000-0003-4363-1876
+  - 0009-0004-0888-0978
+  - 0000-0001-7825-7605
+  - null
+  - 0000-0002-1702-2869
+  - null
+  - 0000-0003-4435-7207
+  - 0000-0001-9913-8525
+  - null
+  - 0000-0002-4844-6955
+  - null
+  - 0000-0003-1460-932X
+  - 0000-0002-2679-3841
+  - 0000-0001-5830-8890
+  - null
+  - 0000-0002-2046-0034
+  - 0000-0003-4338-713X
+  - 0009-0007-8970-909X
+  - 0000-0001-8785-2713
+  - 0000-0003-4087-5920
+  - 0000-0002-6734-6802
+  - null
+  - 0000-0003-1995-2426
+  - 0000-0002-1983-4422
+  - null
+  - 0000-0002-6562-2834
+  - 0000-0002-8179-3959
+  - 0000-0001-5246-2088
+  - 0000-0002-9932-2784
+  - 0000-0001-7131-2261
+  - 0000-0003-1713-9538
+  - 0000-0002-5328-6407
+  - 0000-0001-6860-1513
+  - 0000-0001-5926-7517
+  - 0000-0003-2111-1896
+  - 0000-0001-9758-0176
+  - 0000-0002-6571-0850
+  - 0000-0003-2243-8487
+  - null
+  - null
+  - 0000-0001-5614-8977
+  - 0000-0002-5622-7998
+  - 0000-0001-8627-8203
+  - 0000-0003-4765-9358
+  - 0000-0002-0258-2708
+  - 0000-0002-9122-9550
+  - 0000-0002-6945-7119
+  - 0000-0002-5827-7729
+  - 0000-0001-5713-1675
+  - 0000-0002-1521-5229
+  - null
+  - 0000-0002-9315-8653
+  - 0000-0002-1025-8561
+  - 0000-0002-7211-0095
+  - 0000-0003-3487-8922
+  - 0000-0001-6313-5437
+  - 0000-0002-2690-7685
+  - 0000-0001-7030-2045
+  - 0000-0002-7557-0003
+  - 0000-0002-0882-0607
+  - 0000-0002-0433-7159
+  - 0000-0002-6752-8518
+  - null
+  - 0000-0002-4022-1081
+  - 0000-0001-6983-0641
+  - 0000-0003-3918-8066
+  - 0000-0001-6606-6537
+  - 0000-0002-4025-115X
+  - 0000-0003-2765-7451
+  - 0000-0002-5132-5302
+  - 0000-0002-5924-5876
+  - 0000-0002-5910-0757
+  - 0000-0002-3771-7975
+  - 0000-0003-1600-034X
+  - 0000-0001-6291-9889
+  - 0009-0001-7100-8005
+  - 0000-0002-9656-2037
+  - null
+  - null
+  - null
+  - 0000-0002-4019-0350
+  - 0000-0001-9214-7656
+  - null
+  - 0000-0002-7595-7726
+  - null
+  - 0000-0002-8379-674X
+  - null
+  - 0000-0001-5989-2953
+  - 0000-0003-1813-7649
+  - 0000-0001-8864-035X
+  - 0000-0002-4877-8271
+  - 0000-0002-1464-0354
+  - 0000-0001-8609-8421
+  - 0000-0001-6175-8665
+  - 0000-0001-7569-173X
+year: 2023
+doi: https://doi.org/10.48550/arxiv.2305.08992
+openalex_id: W4376988550
+venue: arXiv
+abstract_screenshot: the-brain-tumor-segmentation-brats-challenge-local-synthesis-of-healthy-brain-ti.png
+keywords:
+  - brain tumor segmentation
+  - inpainting
+  - brain MRI
+  - BraTS
+  - brain extraction
+  - tissue segmentation
+---
+
+A myriad of algorithms for the automatic analysis of brain MR images is available to support clinicians in their decision-making. For brain tumor patients, the image acquisition time series typically starts with an already pathological scan. This poses problems, as many algorithms are designed to analyze healthy brains and provide no guarantee for images featuring lesions. Examples include, but are not limited to, algorithms for brain anatomy parcellation, tissue segmentation, and brain extraction. To solve this dilemma, we introduce the BraTS inpainting challenge. Here, the participants explore inpainting techniques to synthesize healthy brain scans from lesioned ones. The following manuscript contains the task formulation, dataset, and submission procedure. Later, it will be updated to summarize the findings of the challenge. The challenge is organized as part of the ASNR-BraTS MICCAI challenge.
